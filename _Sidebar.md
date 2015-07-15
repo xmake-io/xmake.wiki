@@ -1,0 +1,7 @@
+* [文档](目录)
+* [主页](http://www.tboox.org)
+* [代码](https://github.com/waruqi/xmake)
+* [安装](安装)
+* [更新](更新)
+* [下载](下载)
+* [联系](联系)
