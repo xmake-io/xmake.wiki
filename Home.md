@@ -41,9 +41,9 @@ XMake是一个跨平台自动构建工具，支持在各种主流平台上构建
 工程描述文件：xmake.lua
 
 ```lua
-    add_target("console")
-        set_kind("binary")
-        add_files("src/*.c") 
+add_target("console")
+    set_kind("binary")
+    add_files("src/*.c") 
 ```
 
 配置工程：
