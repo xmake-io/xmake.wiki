@@ -36,6 +36,33 @@ XMake是一个跨平台自动构建工具，支持在各种主流平台上构建
 
 12. 除了可以自动检测依赖模块，也支持手动强制配置模块，还有各种编译flags。
 
+####简单例子
+
+工程描述文件：xmake.lua
+
+   ```lua
+    add_target("console")
+        set_kind("binary")
+        add_files("src/*.c") 
+    ```
+
+配置工程：
+
+   这个是可选的步骤，如果只想编译当前主机平台的项目，是可以不用配置的，默认编译release版本。
+   当然每次配置都会被缓存，不需要每次全部重新配置。
+
+   ```bash
+   cd ./project
+   xmake f -p iphoneos -m debug
+   ```
+
+编译工程：
+ 
+   ```bash
+   cd ./project
+   xmake
+   ```
+
 ####后续工作
 
 1. 完善打包模块，支持对ios、mac、android的app进行一键打包和签名，生成.ipa、.apk、.app的应用程序文件
