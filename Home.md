@@ -58,6 +58,7 @@ or xmake f --plat=macosx --arch=x86_64
 or xmake config --plat=iphoneos --mode=debug
 or xmake config --plat=iphonesimulator
 or xmake config --plat=android --arch=armv7-a --ndk=xxxxx
+or xmake config --cross=i386-mingw32- --toolchains=/xxx/bin
 or xmake config --cxflags="-Dxxx -Ixxx"
 or xmake config --help
 ```
