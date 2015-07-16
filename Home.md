@@ -53,7 +53,13 @@ XMake是一个跨平台自动构建工具，支持在各种主流平台上构建
 
 ```bash
    xmake f -p iphoneos -m debug
+or xmake f --ldflags="-Lxxx -lxxx"
+or xmake f --plat=macosx --arch=x86_64
 or xmake config --plat=iphoneos --mode=debug
+or xmake config --plat=iphonesimulator
+or xmake config --plat=android --arch=armv7-a --ndk=xxxxx
+or xmake config --cxflags="-Dxxx -Ixxx"
+or xmake config --help
 ```
 
 编译工程：
@@ -64,18 +70,32 @@ or xmake -r
 or xmake --rebuild
 ```
 
-运行目标demo：
+运行目标：
 
 ```bash
-   xmake r demo
-or xmake run demo
+   xmake r console
+or xmake run console
 ```
 
 打包所有：
 
 ```bash
    xmake p
+or xmake p --arch="armv7, arm64"
 or xmake package
+or xmake package console
+or xmake package -o /tmp
+or xmake package --output=/tmp
+```
+
+安装目标：
+
+```bash
+   xmake i
+or xmake install
+or xmake install console
+or xmake install -o /tmp
+or xmake install --output=/tmp
 ```
 
 ####后续工作
