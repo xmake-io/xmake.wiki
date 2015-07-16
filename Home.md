@@ -40,28 +40,43 @@ XMake是一个跨平台自动构建工具，支持在各种主流平台上构建
 
 工程描述文件：xmake.lua
 
-   ```lua
+```lua
     add_target("console")
         set_kind("binary")
         add_files("src/*.c") 
-    ```
+```
 
 配置工程：
 
    这个是可选的步骤，如果只想编译当前主机平台的项目，是可以不用配置的，默认编译release版本。
    当然每次配置都会被缓存，不需要每次全部重新配置。
 
-   ```bash
-   cd ./project
+```bash
    xmake f -p iphoneos -m debug
-   ```
+or xmake config --plat=iphoneos --mode=debug
+```
 
 编译工程：
  
-   ```bash
-   cd ./project
+```bash
    xmake
-   ```
+or xmake -r
+or xmake --rebuild
+```
+
+运行目标demo：
+
+```bash
+   xmake r demo
+or xmake run demo
+```
+
+打包所有：
+
+```bash
+   xmake p
+or xmake package
+```
 
 ####后续工作
 
