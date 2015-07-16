@@ -38,6 +38,13 @@ XMake是一个跨平台自动构建工具，支持在各种主流平台上构建
 
 ####简单例子
 
+创建一个c++ console项目：
+
+```bash
+    xmake create -l c++ -t 1 console
+ or xmake create --language=c++ --template=1 console
+```
+
 工程描述文件：xmake.lua
 
 ```lua
