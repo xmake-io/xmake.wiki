@@ -81,7 +81,7 @@ or xmake run console
 
 ```bash
    xmake p
-or xmake p --arch="armv7, arm64"
+or xmake p --archs="armv7, arm64"
 or xmake package
 or xmake package console
 or xmake package -o /tmp
