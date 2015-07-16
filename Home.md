@@ -5,7 +5,7 @@ XMake是一个跨平台自动构建工具，支持在各种主流平台上构建
 * [在线文档](https://github.com/waruqi/xmake/wiki/%E7%9B%AE%E5%BD%95)
 * [在线源码](https://github.com/waruqi/xmake)
 
-### 支持特性
+#### 支持特性
 
 1. 支持windows、mac、linux、ios、android等平台，自动检测不同平台上的编译工具链（也可手动配置）
    编译windows项目采用原生vs的工具链，不需要使用cygwin、mingw（当然这些也支持）
@@ -36,7 +36,7 @@ XMake是一个跨平台自动构建工具，支持在各种主流平台上构建
 
 12. 除了可以自动检测依赖模块，也支持手动强制配置模块，还有各种编译flags。
 
-###后续工作
+####后续工作
 
 1. 完善打包模块，支持对ios、mac、android的app进行一键打包和签名，生成.ipa、.apk、.app的应用程序文件
 2. 完善安装功能，支持对ios、android的app进行安装到设备
