@@ -99,6 +99,16 @@ or xmake install -o /tmp
 or xmake install --output=/tmp
 ```
 
+详细使用方式和参数说明，请参考[文档](https://github.com/waruqi/xmake/wiki/%E7%9B%AE%E5%BD%95)
+或者运行：
+```bash
+   xmake -h
+or xmake --help
+or xmake config --help
+or xmake package --help
+...
+```
+
 ####后续工作
 
 1. 完善打包模块，支持对ios、mac、android的app进行一键打包和签名，生成.ipa、.apk、.app的应用程序文件
