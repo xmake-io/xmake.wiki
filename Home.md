@@ -116,6 +116,8 @@ or xmake package --help
 ...
 ```
 
+也可以参考使用xmake的实际项目：[TBOX](https://github.com/waruqi/tbox)
+
 ####后续工作
 
 1. 完善打包模块，支持对ios、mac、android的app进行一键打包和签名，生成.ipa、.apk、.app的应用程序文件
