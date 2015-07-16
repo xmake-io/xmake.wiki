@@ -1,6 +1,6 @@
 ## 简介
 
-XMake是一个跨平台自动构建工具，支持在各种主流平台上构建项目，类似cmake、autoconf、premake，但是更加的方便易用，工程描述语法更简洁直观，支持平台更多。
+XMake是一个跨平台自动构建工具，支持在各种主流平台上构建项目，类似cmake、automake、premake，但是更加的方便易用，工程描述语法更简洁直观，支持平台更多。
 
 * [在线文档](https://github.com/waruqi/xmake/wiki/%E7%9B%AE%E5%BD%95)
 * [在线源码](https://github.com/waruqi/xmake)
