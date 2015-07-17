@@ -1,1 +1,85 @@
-* [add_files](add_files)
+* 条件判断api
+ * os
+ * archs
+ * plats
+ * modes
+ * options
+
+* 目标设置api
+ * set_kind
+ * set_strip
+ * set_target
+ * set_options
+ * set_version
+ * set_symbols
+ * set_warnings
+ * set_optimize
+ * set_languages
+ * set_headerdir
+ * set_targetdir
+ * set_objectdir
+ * set_installscript
+ * set_packagescript
+ * set_config_h
+ * set_config_h_prefix
+ * add_deps
+ * add_links
+ * [add_files](add_files)
+ * add_target
+ * add_headers
+ * add_linkdirs
+ * add_includedirs
+ * add_defines
+ * add_undefines
+ * add_defines_h
+ * add_undefines_h
+ * add_cflags
+ * add_cxflags
+ * add_cxxflags
+ * add_mflags
+ * add_mxflags
+ * add_mxxflags
+ * add_ldflags
+ * add_arflags
+ * add_shflags
+ * add_cfuncs
+ * add_cxxfuncs
+ * add_options
+ * add_languages
+ * add_vectorexts
+
+* 选项设置api
+ * set_option
+ * set_option_enable
+ * set_option_showmenu
+ * set_option_category
+ * set_option_warnings
+ * set_option_optimize
+ * set_option_languages
+ * set_option_description
+ * add_option_links
+ * add_option_linkdirs
+ * add_option_includedirs
+ * add_option_cincludes
+ * add_option_cxxincludes
+ * add_option_cfuncs
+ * add_option_cxxfuncs
+ * add_option_ctypes
+ * add_option_cxxtypes
+ * add_option_cflags
+ * add_option_cxflags
+ * add_option_cxxflags
+ * add_option_ldflags
+ * add_option_vectorexts
+ * add_option_defines
+ * add_option_defines_if_ok
+ * add_option_defines_h_if_ok
+ * add_option_undefines
+ * add_option_undefines_if_ok
+ * add_option_undefines_h_if_ok
+
+* 其他api
+ * add_subdirs
+ * add_subfiles
+ * add_pkgdirs
+ * add_pkgs
