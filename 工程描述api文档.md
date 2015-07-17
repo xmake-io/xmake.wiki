@@ -23,7 +23,7 @@
  * set_config_h
  * set_config_h_prefix
  * [add_deps](add_deps)
- * add_links
+ * [add_links](add_links)
  * [add_files](add_files)
  * [add_target](add_target)
  * add_headers
