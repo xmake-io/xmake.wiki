@@ -12,8 +12,8 @@ add_target("test2")
 
 add_target("demo")
 
-    -- 设置依赖目标：test1, test2
-    set_deps("test1", "test2")
+    -- 添加依赖目标：test1, test2
+    add_deps("test1", "test2")
 
     -- 链接libtest1.a，libtest2.a
     add_links("test1", "test2")
