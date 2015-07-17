@@ -6,7 +6,7 @@
  * options
 
 * 目标设置api
- * set_kind
+ * [set_kind](set_kind)
  * set_strip
  * set_target
  * set_options
