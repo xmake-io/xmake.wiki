@@ -1,0 +1,22 @@
+添加当前目标的依赖目标，编译的时候，会去优先编译依赖的目标，然后再编译当前目标。。。
+
+```lua
+
+add_target("test1")
+    set_kind("static")
+    set_files("*.c")
+
+add_target("test2")
+    set_kind("static")
+    set_files("*.c")
+
+add_target("demo")
+
+    -- 设置依赖目标：test1, test2
+    set_deps("test1", "test2")
+
+    -- 链接libtest1.a，libtest2.a
+    add_links("test1", "test2")
+```
+
+上面的例子，在编译目标demo的时候，需要先编译test1, test2目标，因为demo会去用到他们
