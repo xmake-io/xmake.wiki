@@ -2,3 +2,10 @@
 
 * debug: 链接的时候，strip掉调试符号
 * all: 链接的时候，strip掉所有符号，包括调试符号
+
+这个api一般在release模式下使用，可以生成更小的二进制程序。。
+
+```lua
+add_target("xxxx")
+    set_strip("all")
+```
