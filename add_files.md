@@ -7,8 +7,7 @@
 ```lua
 add_files("src/test_*.c")
 add_files("src/xxx/**.cpp")
-add_files("src/asm/*.S")
-add_files("src/objc/**/hello.m")
+add_files("src/asm/*.S", "src/objc/**/hello.m")
 ```
 
 add_files的使用其实是相当灵活方便的，其匹配模式我借鉴了premake的风格，但是又对其进行了改善和增强。
