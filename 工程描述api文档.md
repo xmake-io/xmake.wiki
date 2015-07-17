@@ -12,7 +12,7 @@
  * set_options
  * set_version
  * set_symbols
- * set_warnings
+ * [set_warnings](set_warnings)
  * set_optimize
  * set_languages
  * set_headerdir
