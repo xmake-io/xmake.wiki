@@ -1,0 +1,1 @@
+与[set_languages](set_languages)类似，唯一区别是add_languages不会覆盖掉之前的设置
