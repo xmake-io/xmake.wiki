@@ -1,6 +1,6 @@
 * 条件判断api
  * os
- * archs
+ * [archs](archs)
  * [plats](plats)
  * modes
  * options
