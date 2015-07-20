@@ -1,8 +1,8 @@
 * 条件判断api
- * os
+ * [os](os)
  * [archs](archs)
  * [plats](plats)
- * modes
+ * [modes](modes)
  * options
 
 * 目标设置api
