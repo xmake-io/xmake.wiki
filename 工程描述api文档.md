@@ -45,7 +45,7 @@
  * add_cfuncs
  * add_cxxfuncs
  * add_options
- * add_languages
+ * [add_languages](add_languages)
  * add_vectorexts
 
 * 选项设置api
