@@ -22,6 +22,7 @@
  * set_headerdir
  * set_targetdir
  * set_objectdir
+ * set_runscript
  * set_installscript
  * set_packagescript
  * set_config_h
