@@ -25,8 +25,8 @@
  * set_runscript
  * set_installscript
  * set_packagescript
- * set_config_h
- * set_config_h_prefix
+ * [set_config_h](set_config_h)
+ * [set_config_h_prefix](set_config_h)
  * [add_deps](add_deps)
  * [add_links](add_links)
  * [add_files](add_files)
