@@ -7,7 +7,7 @@
  * [archs](archs)
  * [plats](plats)
  * [modes](modes)
- * options
+ * [options](options)
 
 * 目标设置api
  * [set_kind](set_kind)
