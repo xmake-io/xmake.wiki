@@ -32,8 +32,8 @@
  * [add_files](add_files)
  * [add_target](add_target)
  * [add_headers](add_headers)
- * add_linkdirs
- * add_includedirs
+ * [add_linkdirs](add_linkdirs)
+ * [add_includedirs](add_includedirs)
  * add_defines
  * add_undefines
  * add_defines_h
