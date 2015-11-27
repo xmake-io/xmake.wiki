@@ -34,8 +34,8 @@
  * [add_headers](add_headers)
  * [add_linkdirs](add_linkdirs)
  * [add_includedirs](add_includedirs)
- * add_defines
- * add_undefines
+ * [add_defines](add_defines)
+ * [add_undefines](add_undefines)
  * add_defines_h
  * add_undefines_h
  * add_cflags
