@@ -19,7 +19,7 @@
  * [set_warnings](set_warnings)
  * [set_optimize](set_optimize)
  * [set_languages](set_languages)
- * set_headerdir
+ * [set_headerdir](set_headerdir)
  * [set_targetdir](set_targetdir)
  * [set_objectdir](set_objectdir)
  * set_runscript
@@ -31,7 +31,7 @@
  * [add_links](add_links)
  * [add_files](add_files)
  * [add_target](add_target)
- * add_headers
+ * [add_headers](add_headers)
  * add_linkdirs
  * add_includedirs
  * add_defines
