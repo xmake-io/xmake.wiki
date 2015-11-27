@@ -84,7 +84,7 @@
  * add_option_undefines_h_if_ok
 
 * 其他api
- * add_subdirs
- * add_subfiles
+ * [add_subdirs](add_subdirs)
+ * [add_subfiles](add_subfiles)
  * add_pkgdirs
  * add_pkgs
