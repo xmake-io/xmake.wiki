@@ -20,8 +20,8 @@
  * [set_optimize](set_optimize)
  * [set_languages](set_languages)
  * set_headerdir
- * set_targetdir
- * set_objectdir
+ * [set_targetdir](set_targetdir)
+ * [set_objectdir](set_objectdir)
  * set_runscript
  * set_installscript
  * set_packagescript
