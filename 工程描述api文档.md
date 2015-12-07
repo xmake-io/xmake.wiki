@@ -87,5 +87,5 @@
 * 其他api
  * [add_subdirs](add_subdirs)
  * [add_subfiles](add_subfiles)
- * add_pkgdirs
- * add_pkgs
+ * [add_pkgdirs](依赖包的添加和自动检测机制)
+ * [add_pkgs](依赖包的添加和自动检测机制)
