@@ -49,7 +49,7 @@
  * add_shflags
  * add_cfuncs
  * add_cxxfuncs
- * add_options
+ * [add_options](高级特性之自定义选项)
  * [add_languages](add_languages)
  * [add_vectorexts](add_vectorexts)
 
@@ -62,26 +62,27 @@
  * set_option_optimize
  * set_option_languages
  * set_option_description
- * add_option_links
- * add_option_linkdirs
- * add_option_includedirs
- * add_option_cincludes
- * add_option_cxxincludes
- * add_option_cfuncs
- * add_option_cxxfuncs
- * add_option_ctypes
- * add_option_cxxtypes
- * add_option_cflags
- * add_option_cxflags
- * add_option_cxxflags
- * add_option_ldflags
- * add_option_vectorexts
- * add_option_defines
- * add_option_defines_if_ok
- * add_option_defines_h_if_ok
- * add_option_undefines
- * add_option_undefines_if_ok
- * add_option_undefines_h_if_ok
+ * [add_option](高级特性之自定义选项)
+ * [add_option_links](高级特性之自定义选项)
+ * [add_option_linkdirs](高级特性之自定义选项)
+ * [add_option_includedirs](高级特性之自定义选项)
+ * [add_option_cincludes](高级特性之自定义选项)
+ * [add_option_cxxincludes](高级特性之自定义选项)
+ * [add_option_cfuncs](高级特性之自定义选项)
+ * [add_option_cxxfuncs](高级特性之自定义选项)
+ * [add_option_ctypes](高级特性之自定义选项)
+ * [add_option_cxxtypes](高级特性之自定义选项)
+ * [add_option_cflags](高级特性之自定义选项)
+ * [add_option_cxflags](高级特性之自定义选项)
+ * [add_option_cxxflags](高级特性之自定义选项)
+ * [add_option_ldflags](高级特性之自定义选项)
+ * [add_option_vectorexts](高级特性之自定义选项)
+ * [add_option_defines](高级特性之自定义选项)
+ * [add_option_defines_if_ok](高级特性之自定义选项)
+ * [add_option_defines_h_if_ok](高级特性之自定义选项)
+ * [add_option_undefines](高级特性之自定义选项)
+ * [add_option_undefines_if_ok](高级特性之自定义选项)
+ * [add_option_undefines_h_if_ok](高级特性之自定义选项)
 
 * 其他api
  * [add_subdirs](add_subdirs)
