@@ -22,9 +22,9 @@
  * [set_headerdir](set_headerdir)
  * [set_targetdir](set_targetdir)
  * [set_objectdir](set_objectdir)
- * set_runscript
- * set_installscript
- * set_packagescript
+ * [set_runscript](高级特性之自定义脚本使用)
+ * [set_installscript](高级特性之自定义脚本使用)
+ * [set_packagescript](高级特性之自定义脚本使用)
  * [set_config_h](set_config_h)
  * [set_config_h_prefix](set_config_h)
  * [add_deps](add_deps)
