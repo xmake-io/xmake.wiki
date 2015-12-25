@@ -118,8 +118,9 @@ or xmake package --help
 
 也可以参考一些使用xmake的项目：
 
-* [TBOX](https://github.com/waruqi/tbox)
-* [GBOX](https://github.com/waruqi/gbox)
+* [tbox](https://github.com/waruqi/tbox)
+* [gbox](https://github.com/waruqi/gbox)
+* [more](使用xmake的开源库)
 
 ####后续工作
 
