@@ -47,8 +47,10 @@
  * add_ldflags
  * add_arflags
  * add_shflags
- * add_cfuncs
- * add_cxxfuncs
+ * [add_cfunc](高级特性之批量检测库函数)
+ * [add_cfuncs](高级特性之批量检测库函数)
+ * [add_cxxfunc](高级特性之批量检测库函数)
+ * [add_cxxfuncs](高级特性之批量检测库函数)
  * [add_options](高级特性之自定义选项)
  * [add_languages](add_languages)
  * [add_vectorexts](add_vectorexts)
