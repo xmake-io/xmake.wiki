@@ -124,13 +124,13 @@ or xmake package --help
 
 ####后续工作
 
-1. 完善打包模块，支持对ios、mac、android的app进行一键打包和签名，生成.ipa、.apk、.app的应用程序文件
+1. 完善打包模块，支持对ios、mac、android的app进行一键打包和签名，生成.ipa、.apk、.app、.deb、.rmp的应用和安装包文件
 2. 完善安装功能，支持对ios、android的app进行安装到设备
-3. 实现调试功能
+3. 实现调试功能，实现在pc、ios、android等设备进行真机调试
 4. 实现自动生成doxygen文档功能
 5. 增加一些实用的工程描述api，例如：下载api，可以自动下载缺少的依赖库等等。。
 6. 解析automake、cmake的工程，并自动生成xmake的描述文件，实现无缝编译（如果这个实现成功的话，以后移植编译一些开源代码就更方便了）
-
+7. 实现插件化管理，可以扩展自己的命令、脚本、api、编译平台和工具链
 
 #### 捐助
 ##### alipay
