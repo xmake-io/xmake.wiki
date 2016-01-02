@@ -38,15 +38,15 @@
  * [add_undefines](add_undefines)
  * add_defines_h
  * add_undefines_h
- * add_cflags
- * add_cxflags
- * add_cxxflags
- * add_mflags
- * add_mxflags
- * add_mxxflags
- * add_ldflags
- * add_arflags
- * add_shflags
+ * [add_cflags](add_cflags)
+ * [add_cxflags](add_cxflags)
+ * [add_cxxflags](add_cxxflags)
+ * [add_mflags](add_mflags)
+ * [add_mxflags](add_mxflags)
+ * [add_mxxflags](add_mxxflags)
+ * [add_ldflags](add_ldflags)
+ * [add_arflags](add_arflags)
+ * [add_shflags](add_shflags)
  * [add_cfunc](高级特性之批量检测库函数)
  * [add_cfuncs](高级特性之批量检测库函数)
  * [add_cxxfunc](高级特性之批量检测库函数)
