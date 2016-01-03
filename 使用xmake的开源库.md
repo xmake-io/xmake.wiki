@@ -3,3 +3,4 @@
 * [tbox](https://github.com/waruqi/tbox)：轻量级跨平台c开发库
 * [gbox](https://github.com/waruqi/gbox)：轻量级跨平台c图形库
 * [itrace](https://github.com/waruqi/itrace)：ios/macosx下objc方法的动态追踪记录工具
+* [libsvx](https://github.com/caikelun/libsvx)：linux下的高性能服务器通信框架
