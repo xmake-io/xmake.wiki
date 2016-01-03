@@ -167,6 +167,7 @@ some projects using xmake:
 
 * [tbox](https://github.com/waruqi/tbox)
 * [gbox](https://github.com/waruqi/gbox)
+* [libsvx](https://github.com/caikelun/libsvx)
 * [more](https://github.com/waruqi/xmake/wiki/%E4%BD%BF%E7%94%A8xmake%E7%9A%84%E5%BC%80%E6%BA%90%E5%BA%93)
 
 #### contacts
@@ -180,7 +181,7 @@ some projects using xmake:
 ####donate
 
 xmake is a personal open source project, its development needs your help.
-If you would like to support the development of xmake, welcome to donate us.
+If you would like to support the development of xmake, welcome to donate to us.
 
 Thanks!
 
@@ -311,6 +312,7 @@ or xmake package --help
 
 * [tbox](https://github.com/waruqi/tbox)
 * [gbox](https://github.com/waruqi/gbox)
+* [libsvx](https://github.com/caikelun/libsvx)
 * [more](使用xmake的开源库)
 
 ####后续工作
