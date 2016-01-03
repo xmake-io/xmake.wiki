@@ -181,11 +181,73 @@ or xmake package --help
 6. 解析automake、cmake的工程，并自动生成xmake的描述文件，实现无缝编译（如果这个实现成功的话，以后移植编译一些开源代码就更方便了）
 7. 实现插件化管理，可以扩展自己的命令、脚本、api、编译平台和工具链
 
-#### 捐助
-##### alipay
+####简单例子
+
+```lua
+-- the debug mode
+if modes("debug") then
+    
+    -- enable the debug symbols
+    set_symbols("debug")
+
+    -- disable optimization
+    set_optimize("none")
+end
+
+-- the release mode
+if modes("release") then
+
+    -- set the symbols visibility: hidden
+    set_symbols("hidden")
+
+    -- enable fastest optimization
+    set_optimize("fastest")
+
+    -- strip all symbols
+    set_strip("all")
+end
+
+-- add target
+add_target("test")
+
+    -- set kind
+    set_kind("static")
+
+    -- add files
+    add_files("src/*.c") 
+
+```
+
+#### 联系方式
+
+- email:   	    
+	- waruqi@gmail.com
+	- waruqi@126.com
+- source:  	    
+	- [github](https://github.com/waruqi/xmake)
+	- [coding](https://coding.net/u/waruqi/p/xmake/git)
+	- [oschina](http://git.oschina.net/tboox/xmake)
+- website: 	    
+	- http://www.tboox.org
+	- http://www.tboox.net
+- download:
+ 	- [github](https://github.com/waruqi/xmake/archive/master.zip)
+ 	- [coding](https://coding.net/u/waruqi/p/xmake/git/archive/master)
+ 	- [oschina](http://git.oschina.net/tboox/xmake/repository/archive?ref=master)
+- document:
+	- [github](https://github.com/waruqi/xmake/wiki/)
+	- [oschina](http://git.oschina.net/tboox/xmake/wikis/home)
+- qq(group):    
+	- 343118190
+
+####捐助
+
+xmake是个人开源，它的发展需要您的帮助，如果您愿意支持xmake的开发，欢迎为其捐赠，支持xmake的发展。
+
+####alipay
 <img src="http://www.tboox.net/ruki/alipay.png" alt="alipay" width="128" height="128">
 
-##### paypal
+####paypal
 <a href="http://tboox.net/%E6%8D%90%E5%8A%A9/">
-<img src="https://www.paypalobjects.com/en_US/i/btn/btn_donate_SM.gif" alt="palpay">
+<img src="https://www.paypalobjects.com/en_US/i/btn/btn_donate_SM.gif" alt="paypal">
 </a>
