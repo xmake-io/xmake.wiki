@@ -1,3 +1,5 @@
+#The Automatic Cross-platform Build Tool
+
 ## introduction
 
 xmake is a cross-platform automatic build tool.
