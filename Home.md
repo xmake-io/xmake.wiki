@@ -1,8 +1,10 @@
-xmake is an automatic cross-platform build tool.
+## introduction
+
+xmake is a cross-platform automatic build tool.
 
 It is similar to cmake, automake, premake, but more convenient and easy to use.
 
-##features
+####features
 
 1. create projects and supports many project templates
 2. support c/c++, objc/c++, swift and assembly language
@@ -34,12 +36,93 @@ It is similar to cmake, automake, premake, but more convenient and easy to use.
 10. custom platforms and toolchains
 11. custom rules for package/compiler/linker
 
-##documents
+####examples
+
+create a c++ console project：
+
+```bash
+    xmake create -l c++ -t 1 console
+ or xmake create --language=c++ --template=1 console
+```
+
+project makefile：xmake.lua
+
+```lua
+add_target("console")
+    set_kind("binary")
+    add_files("src/*.c") 
+```
+
+configure project：
+
+   This is optional, if you compile the targets only for linux, macosx and windows and the default compilation mode is release.
+
+   The configuration arguments will be cached and you need not input all arguments each time.
+
+```bash
+   xmake f -p iphoneos -m debug
+or xmake f --ldflags="-Lxxx -lxxx"
+or xmake f --plat=macosx --arch=x86_64
+or xmake config --plat=iphoneos --mode=debug
+or xmake config --plat=iphonesimulator
+or xmake config --plat=android --arch=armv7-a --ndk=xxxxx
+or xmake config --cross=i386-mingw32- --toolchains=/xxx/bin
+or xmake config --cxflags="-Dxxx -Ixxx"
+or xmake config --help
+```
+
+compile project：
+ 
+```bash
+   xmake
+or xmake -r
+or xmake --rebuild
+```
+
+run target：
+
+```bash
+   xmake r console
+or xmake run console
+```
+
+package all：
+
+```bash
+   xmake p
+or xmake p --archs="armv7, arm64"
+or xmake package
+or xmake package console
+or xmake package -o /tmp
+or xmake package --output=/tmp
+```
+
+install targets：
+
+```bash
+   xmake i
+or xmake install
+or xmake install console
+or xmake install -o /tmp
+or xmake install --output=/tmp
+```
+
+If you need known more detailed usage，please refer to [documents](https://github.com/waruqi/xmake/wiki/documents)
+or run：
+```bash
+   xmake -h
+or xmake --help
+or xmake config --help
+or xmake package --help
+...
+```
+
+####documents
 
 * [documents](https://github.com/waruqi/xmake/wiki/documents)
 * [codes](https://github.com/waruqi/xmake)
 
-##projects
+####projects
 
 some projects using xmake:
 
