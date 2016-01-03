@@ -1,3 +1,52 @@
+xmake is an automatic cross-platform build tool.
+
+It is similar to cmake, automake, premake, but more convenient and easy to use.
+
+##features
+
+1. create projects and supports many project templates
+2. support c/c++, objc/c++, swift and assembly language
+3. automatically probe the host environment and configure project 
+4. build and rebuild project 
+5. clean generated target files
+6. package the project targets automatically
+   - *.ipa for ios(feature)
+   - *.apk for android(feature)
+   - *.pkg for library
+   - *.app for macosx(feature)
+   - *.exe for windows
+   - others
+
+7. install target
+8. run a given target
+9. describe the project file using lua script, more flexible and simple
+	```lua
+	
+	-- xmake.lua
+    add_target("console")
+
+        -- set kind
+        set_kind("binary")
+
+        -- add files
+        add_files("src/*.c") 
+    ```
+10. custom platforms and toolchains
+11. custom rules for package/compiler/linker
+
+##documents
+
+* [documents](https://github.com/waruqi/xmake/wiki/documents)
+* [codes](https://github.com/waruqi/xmake)
+
+##projects
+
+some projects using xmake:
+
+* [tbox](https://github.com/waruqi/tbox)
+* [gbox](https://github.com/waruqi/gbox)
+* [more](https://github.com/waruqi/xmake/wiki/%E4%BD%BF%E7%94%A8xmake%E7%9A%84%E5%BC%80%E6%BA%90%E5%BA%93)
+
 ## 简介
 
 XMake是一个跨平台自动构建工具，支持在各种主流平台上构建项目，类似cmake、automake、premake，但是更加的方便易用，工程描述语法更简洁直观，支持平台更多，并且集创建、配置、编译、打包、安装、卸载、运行于一体。
