@@ -5,7 +5,6 @@
 * [代码](https://github.com/waruqi/xmake)
 * [安装](安装)
 * [更新](更新)
-* [下载](下载)
 * [联系](联系)
 * [公告](公告)
 
@@ -16,5 +15,4 @@
 * [code](https://github.com/waruqi/xmake)
 * [install](install)
 * [changelogs](changelogs)
-* [download](下载)
 * [contacts](contacts)
