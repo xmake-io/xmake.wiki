@@ -2,7 +2,7 @@
   * [windows](install)
   * [macosx/linux](install)
 * usage
-  * [create](create)
+  * [create empty project](create empty project)
   * [compile](compile)
   * [run](run)
   * [package](package)
