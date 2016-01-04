@@ -12,7 +12,7 @@
 * [documents](documents)
 * [api](api)
 * [website](http://www.tboox.org)
-* [code](https://github.com/waruqi/xmake)
+* [sources](https://github.com/waruqi/xmake)
 * [install](install)
 * [changelogs](changelogs)
 * [contacts](contacts)
