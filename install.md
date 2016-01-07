@@ -8,4 +8,4 @@
 ####linux/macosx
 1. git clone git@github.com:waruqi/xmake.git
 2. cd ./xmake
-3. ./install
+3. sudo ./install
