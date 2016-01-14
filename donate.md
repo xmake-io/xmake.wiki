@@ -15,3 +15,7 @@ Thanks!
 
 <img src="http://www.tboox.net/ruki/alipay.png" alt="alipay" width="256" height="256">
 
+#### 支付宝账号
+
+waruqi@gmail.com
+
