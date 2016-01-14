@@ -6,6 +6,7 @@
 * [安装](安装)
 * [更新](更新)
 * [联系](联系)
+* [捐赠](donate)
 * [公告](公告)
 
 ### English
@@ -16,3 +17,4 @@
 * [install](install)
 * [changelogs](changelogs)
 * [contacts](contacts)
+* [donate](donate)
