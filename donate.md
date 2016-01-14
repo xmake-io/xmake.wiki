@@ -1,15 +1,17 @@
+xmake是个人开源，它的发展需要您的帮助，如果您愿意支持xmake的开发，欢迎为其捐赠，支持xmake的发展。
+
 xmake is a personal open source project, its development needs your help.
 If you would like to support the development of xmake, welcome to donate to us.
 
 Thanks!
 
-##paypal
+####paypal
+
 <a href="http://tboox.net/%E6%8D%90%E5%8A%A9/">
 <img src="https://www.paypalobjects.com/en_US/i/btn/btn_donate_SM.gif" alt="paypal">
 </a>
 
-xmake是个人开源，它的发展需要您的帮助，如果您愿意支持xmake的开发，欢迎为其捐赠，支持xmake的发展。
+#### alipay 
 
-## alipay 
 <img src="http://www.tboox.net/ruki/alipay.png" alt="alipay" width="256" height="256">
 
