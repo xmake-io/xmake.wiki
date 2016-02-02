@@ -7,7 +7,7 @@ Thanks!
 
 ####paypal
 
-<a href="http://tboox.net/%E6%8D%90%E5%8A%A9/">
+<a href="http://tboox.org/donation.html">
 <img src="https://www.paypalobjects.com/en_US/i/btn/btn_donate_SM.gif" alt="paypal">
 </a>
 
@@ -19,3 +19,8 @@ Thanks!
 
 waruqi@gmail.com
 
+#### 捐助者列表（Supporters）
+
+#####2016.01.29
+* [Evgeny Kulikov](xak@list.ru): $2
+* 建忠：¥20.16
