@@ -10,7 +10,44 @@
     set_config_h_prefix("TB_CONFIG")
 ```
 
-想要自己添加自动检测选项，并生成头文件，可以参看add_option的接口说明，这里给个简单的例子：
+想要自己添加自动检测选项，并生成头文件，可以参看option的接口说明，这里给个简单的例子：
+
+新版本：
+
+```lua
+
+-- 添加自动检测选项
+option("wchar_t")
+
+    -- 添加对wchar_t类型的检测
+    add_ctypes("wchar_t")
+
+    -- 如果检测通过，自动生成 TB_CONFIG_TYPE_HAVE_WCHAR的宏开关到config.h
+    add_defines_h_if_ok("$(prefix)_TYPE_HAVE_WCHAR")
+
+
+-- 添加手动设置选项: xmake f --float=true
+option("float")
+
+    -- 默认启用float选项
+    set_enable(true)
+
+    -- 在xmake f --help的菜单中显示该选项
+    set_showmenu(true)
+
+    -- 在xmake f --help的菜单中分类显示
+    set_category("option")
+
+    -- 在xmake f --help的菜单中显示详细描述
+    set_description("Enable or disable the float type")
+
+    -- 如果设置启用，自动生成 TB_CONFIG_TYPE_HAVE_FLOAT的宏开关到config.h
+    add_defines_h_if_ok("$(prefix)_TYPE_HAVE_FLOAT")
+
+```
+
+老版本 v1.0.x ：
+
 ```lua
 
 -- 添加自动检测选项
