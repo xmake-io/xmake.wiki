@@ -63,13 +63,12 @@ add_files("libm/idivi8.c")
 add_files("platform/*.c|aicp.c")
 
 -- 如果当前架构是arm，则添加arm相关的asm优化代码
-if archs("arm.*") then
+if is_arch("arm.*") then
     add_files("utils/impl/crc_arm.S")
 end
 
 -- 如果当前启用了charset模块，那么添加对应的c文件（这里的文件在上面是被过滤掉的）
--- options接口后续会详解
-if options("charset") then 
+if is_option("charset") then 
     add_files("charset/**.c")
     add_files("stream/impl/filter/charset.c")
 end
