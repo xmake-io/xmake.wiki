@@ -49,8 +49,8 @@
  * [add_includedirs](add_includedirs)
  * [add_defines](add_defines)
  * [add_undefines](add_undefines)
- * add_defines_h
- * add_undefines_h
+ * [add_defines_h](add_defines_h)
+ * [add_undefines_h](add_undefines_h)
  * [add_cflags](add_cflags)
  * [add_cxflags](add_cxflags)
  * [add_cxxflags](add_cxxflags)
