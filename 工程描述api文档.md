@@ -7,9 +7,9 @@
  * [is_option](is_option)
 
 * 目标设置api
+ * [target](target)
  * [set_kind](set_kind)
  * [set_strip](set_strip)
- * [set_target](set_target)
  * set_options
  * [set_version](set_version)
  * [set_symbols](set_symbols)
@@ -27,7 +27,6 @@
  * [add_deps](add_deps)
  * [add_links](add_links)
  * [add_files](add_files)
- * [target](target)
  * [add_headers](add_headers)
  * [add_linkdirs](add_linkdirs)
  * [add_includedirs](add_includedirs)
