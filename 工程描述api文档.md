@@ -104,4 +104,4 @@
  * [add_subdirs](add_subdirs)
  * [add_subfiles](add_subfiles)
  * [add_packagedirs](依赖包的添加和自动检测机制)
- * add_plugindirs
+ * [add_plugindirs](add_plugindirs)
