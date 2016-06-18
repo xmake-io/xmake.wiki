@@ -9,9 +9,8 @@ add_defines("DEBUG")
 
 -- 定义目标demo，并进入demo设置模式
 target("demo")
-
-    -- 一些对demo的设置参数
-    -- ...
+    set_kind("binary")
+    add_files("src/demo.c")
 
 -- 重新进入demo目标域，添加test.c文件
 target("demo")
