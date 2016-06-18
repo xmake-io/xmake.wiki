@@ -1,3 +1,6 @@
+* 根域api
+ * [set_project](set_project)
+ * [set_version](set_version)
 
 * 条件判断api
  * [is_os](is_os)
@@ -11,7 +14,6 @@
  * [set_kind](set_kind)
  * [set_strip](set_strip)
  * [set_options](高级特性之自定义选项)
- * [set_version](set_version)
  * [set_symbols](set_symbols)
  * [set_warnings](set_warnings)
  * [set_optimize](set_optimize)
