@@ -1,6 +1,6 @@
 
 * 导入模块api
- * [import](import)
+ * [import](import_v1.0.x)
 
 * 条件判断api
  * [os](os)
