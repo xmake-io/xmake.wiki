@@ -5,6 +5,15 @@
 
 这个api一般在release模式下使用，可以生成更小的二进制程序。。
 
+新版本：
+
+```lua
+target("xxxx")
+    set_strip("all")
+```
+
+v1.0.x:
+
 ```lua
 add_target("xxxx")
     set_strip("all")
