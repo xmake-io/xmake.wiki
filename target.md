@@ -16,8 +16,4 @@ target("demo")
 -- 重新进入demo目标域，添加test.c文件
 target("demo")
     add_files("src/test.c")
-
--- add_defines("DEBUG") 对所有option域是没有影响的
-option("module")
-    ...
 ```
