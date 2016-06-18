@@ -10,7 +10,7 @@
  * [target](target)
  * [set_kind](set_kind)
  * [set_strip](set_strip)
- * set_options
+ * [set_options](高级特性之自定义选项)
  * [set_version](set_version)
  * [set_symbols](set_symbols)
  * [set_warnings](set_warnings)
