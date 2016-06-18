@@ -1,0 +1,91 @@
+
+* 条件判断api
+ * [is_os](is_os)
+ * [is_arch](is_arch)
+ * [is_plat](is_plat)
+ * [is_mode](is_mode)
+ * [is_option](is_option)
+
+* 目标设置api
+ * [set_kind](set_kind)
+ * [set_strip](set_strip)
+ * [set_target](set_target)
+ * set_options
+ * [set_version](set_version)
+ * [set_symbols](set_symbols)
+ * [set_warnings](set_warnings)
+ * [set_optimize](set_optimize)
+ * [set_languages](set_languages)
+ * [set_headerdir](set_headerdir)
+ * [set_targetdir](set_targetdir)
+ * [set_objectdir](set_objectdir)
+ * [set_runscript](高级特性之自定义脚本使用)
+ * [set_installscript](高级特性之自定义脚本使用)
+ * [set_packagescript](高级特性之自定义脚本使用)
+ * [set_config_h](set_config_h)
+ * [set_config_h_prefix](set_config_h)
+ * [add_deps](add_deps)
+ * [add_links](add_links)
+ * [add_files](add_files)
+ * [target](target)
+ * [add_headers](add_headers)
+ * [add_linkdirs](add_linkdirs)
+ * [add_includedirs](add_includedirs)
+ * [add_defines](add_defines)
+ * [add_undefines](add_undefines)
+ * add_defines_h
+ * add_undefines_h
+ * [add_cflags](add_cflags)
+ * [add_cxflags](add_cxflags)
+ * [add_cxxflags](add_cxxflags)
+ * [add_mflags](add_mflags)
+ * [add_mxflags](add_mxflags)
+ * [add_mxxflags](add_mxxflags)
+ * [add_ldflags](add_ldflags)
+ * [add_arflags](add_arflags)
+ * [add_shflags](add_shflags)
+ * [add_cfunc](高级特性之批量检测库函数)
+ * [add_cfuncs](高级特性之批量检测库函数)
+ * [add_cxxfunc](高级特性之批量检测库函数)
+ * [add_cxxfuncs](高级特性之批量检测库函数)
+ * [add_options](高级特性之自定义选项)
+ * [add_languages](add_languages)
+ * [add_vectorexts](add_vectorexts)
+
+* 选项设置api
+ * [option](高级特性之自定义选项)
+ * set_enable
+ * set_showmenu
+ * set_category
+ * set_warnings
+ * set_optimize
+ * set_languages
+ * set_description
+ * add_bindings
+ * add_rbindings
+ * [add_links](高级特性之自定义选项)
+ * [add_linkdirs](高级特性之自定义选项)
+ * [add_includedirs](高级特性之自定义选项)
+ * [add_cincludes](高级特性之自定义选项)
+ * [add_cxxincludes](高级特性之自定义选项)
+ * [add_cfuncs](高级特性之自定义选项)
+ * [add_cxxfuncs](高级特性之自定义选项)
+ * [add_ctypes](高级特性之自定义选项)
+ * [add_cxxtypes](高级特性之自定义选项)
+ * [add_cflags](高级特性之自定义选项)
+ * [add_cxflags](高级特性之自定义选项)
+ * [add_cxxflags](高级特性之自定义选项)
+ * [add_ldflags](高级特性之自定义选项)
+ * [add_vectorexts](高级特性之自定义选项)
+ * [add_defines](高级特性之自定义选项)
+ * [add_defines_if_ok](高级特性之自定义选项)
+ * [add_defines_h_if_ok](高级特性之自定义选项)
+ * [add_undefines](高级特性之自定义选项)
+ * [add_undefines_if_ok](高级特性之自定义选项)
+ * [add_undefines_h_if_ok](高级特性之自定义选项)
+
+* 其他api
+ * [add_subdirs](add_subdirs)
+ * [add_subfiles](add_subfiles)
+ * [add_pkgdirs](依赖包的添加和自动检测机制)
+ * [add_pkgs](依赖包的添加和自动检测机制)
