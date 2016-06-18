@@ -1,15 +1,19 @@
-* 根域api
+根域api
  * [set_project](set_project)
  * [set_version](set_version)
+ * [add_subdirs](add_subdirs)
+ * [add_subfiles](add_subfiles)
+ * [add_packagedirs](依赖包的添加和自动检测机制)
+ * [add_plugindirs](add_plugindirs)
 
-* 条件判断api
+条件判断api
  * [is_os](is_os)
  * [is_arch](is_arch)
  * [is_plat](is_plat)
  * [is_mode](is_mode)
  * [is_option](is_option)
 
-* 目标设置api
+目标设置api
  * [target](target)
  * [set_kind](set_kind)
  * [set_strip](set_strip)
@@ -68,17 +72,17 @@
  * [add_languages](add_languages)
  * [add_vectorexts](add_vectorexts)
 
-* 选项设置api
+选项设置api
  * [option](高级特性之自定义选项)
- * set_enable
- * set_showmenu
- * set_category
- * set_warnings
- * set_optimize
- * set_languages
- * set_description
- * add_bindings
- * add_rbindings
+ * [set_enable](高级特性之自定义选项)
+ * [set_showmenu](高级特性之自定义选项)
+ * [set_category](高级特性之自定义选项)
+ * [set_warnings](高级特性之自定义选项)
+ * [set_optimize](高级特性之自定义选项)
+ * [set_languages](高级特性之自定义选项)
+ * [set_description](高级特性之自定义选项)
+ * [add_bindings](高级特性之选项绑定)
+ * [add_rbindings](高级特性之选项绑定)
  * [add_links](高级特性之自定义选项)
  * [add_linkdirs](高级特性之自定义选项)
  * [add_includedirs](高级特性之自定义选项)
@@ -99,9 +103,3 @@
  * [add_undefines](高级特性之自定义选项)
  * [add_undefines_if_ok](高级特性之自定义选项)
  * [add_undefines_h_if_ok](高级特性之自定义选项)
-
-* 其他api
- * [add_subdirs](add_subdirs)
- * [add_subfiles](add_subfiles)
- * [add_packagedirs](依赖包的添加和自动检测机制)
- * [add_plugindirs](add_plugindirs)
