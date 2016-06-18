@@ -14,6 +14,6 @@ if is_plat("macosx", "iphoneos") then
 end
 ```
 
-目前支持的平台有：windows、linux、macosx、android、iphoneos、iphonesimulator
+目前支持的平台有：windows、linux、macosx、android、iphoneos、watchos...
 
 当然你也可以自己扩展添加自己的平台。。。
