@@ -3,14 +3,15 @@
  * [set_version](set_version)
  * [add_subdirs](add_subdirs)
  * [add_subfiles](add_subfiles)
- * [add_packagedirs](add_packagedirs)
  * [add_plugindirs](add_plugindirs)
+ * [add_packagedirs](add_packagedirs)
 
 条件判断api
  * [is_os](is_os)
  * [is_arch](is_arch)
  * [is_plat](is_plat)
  * [is_mode](is_mode)
+ * [is_kind](is_kind)
  * [is_option](is_option)
 
 目标设置api
