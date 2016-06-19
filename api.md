@@ -104,3 +104,23 @@ option api
  * [add_undefines](高级特性之自定义选项)
  * [add_undefines_if_ok](高级特性之自定义选项)
  * [add_undefines_h_if_ok](高级特性之自定义选项)
+
+task任务api
+ * [set_menu](高级特性之自定义task任务)
+ * [set_category](高级特性之自定义task任务)
+ * [on_run](高级特性之自定义task任务)
+
+platform平台api
+ * set_os
+ * set_menu
+ * set_hosts
+ * set_archs
+ * set_checker
+ * set_tooldirs
+ * on_load
+
+template模板api
+ * set_description
+ * set_projectdir
+ * add_macros
+ * add_macrofiles
