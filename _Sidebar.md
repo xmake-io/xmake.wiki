@@ -17,4 +17,4 @@
 * [Install](install)
 * [Changelogs](changelogs)
 * [Contacts](contacts)
-* [Donate](donate)
+* [Donation](donate)
