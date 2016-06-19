@@ -14,7 +14,7 @@
  * [is_kind](is_kind)
  * [is_option](is_option)
 
-目标设置api
+target目标设置api
  * [target](target)
  * [set_kind](set_kind)
  * [set_strip](set_strip)
@@ -73,7 +73,7 @@
  * [add_languages](add_languages)
  * [add_vectorexts](add_vectorexts)
 
-选项设置api
+option选项设置api
  * [option](高级特性之自定义选项)
  * [set_enable](高级特性之自定义选项)
  * [set_showmenu](高级特性之自定义选项)
@@ -104,3 +104,23 @@
  * [add_undefines](高级特性之自定义选项)
  * [add_undefines_if_ok](高级特性之自定义选项)
  * [add_undefines_h_if_ok](高级特性之自定义选项)
+
+task任务api
+ * [set_menu](高级特性之自定义task任务)
+ * [set_category](高级特性之自定义task任务)
+ * [on_run](高级特性之自定义task任务)
+
+platform平台api
+ * set_os
+ * set_menu
+ * set_hosts
+ * set_archs
+ * set_checker
+ * set_tooldirs
+ * on_load
+
+template模板api
+ * set_description
+ * set_projectdir
+ * add_macros
+ * add_macrofiles
