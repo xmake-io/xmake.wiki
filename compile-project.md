@@ -35,7 +35,7 @@ We need to describe them for the debug and release compile mode in xmake.lua fil
 ```lua
 
 -- the debug mode
-if modes("debug") then
+if is_mode("debug") then
     
     -- enable the debug symbols
     set_symbols("debug")
@@ -45,20 +45,13 @@ if modes("debug") then
 
     -- add defines for debug
     add_defines("__tb_debug__")
-
-    -- attempt to enable some checkers for pc
-    if archs("i386", "x86_64") then
-        add_cxflags("-fsanitize=address", "-ftrapv")
-        add_mxflags("-fsanitize=address", "-ftrapv")
-        add_ldflags("-fsanitize=address")
-    end
 end
 
 -- the release or profile modes
-if modes("release", "profile") then
+if is_mode("release", "profile") then
 
     -- the release mode
-    if modes("release") then
+    if is_mode("release") then
         
         -- set the symbols visibility: hidden
         set_symbols("hidden")
@@ -79,7 +72,7 @@ if modes("release", "profile") then
     end
 
     -- for pc
-    if archs("i386", "x86_64") then
+    if is_arch("i386", "x86_64") then
  
         -- enable fastest optimization
         set_optimize("fastest")
@@ -143,9 +136,11 @@ We also can compile target using other cross-toolchains for the linux and androi
 
 ```bash
    xmake f -p android -a armv7-a --cross=arm-linux-androideabi- --toolchains=/xxxx/bin
-or xmake f -p linux --cross=arm-linux-androideabi- --toolchains=/xxxx/bin --ldflags="-arch armv7 -L/use/lib -lm -lc -lz" --cxflags="-I/usr/include"
+or xmake f -p linux --cross=arm-linux-androideabi- --toolchains=/toolsdk/bin --ldflags="-arch armv7 -L/use/lib -lm -lc -lz" --cxflags="-I/usr/include"
+or xmake f -p mingw --sdk=/mingwsdk
+or xmake f -p linux --sdk=/toolsdk
 
-   xmake -r
+   xmake 
 ```
 
 Uses `--clean` argument for cleaning up all cached configuration
@@ -180,22 +175,18 @@ Options:
     -p PLAT, --plat=PLAT                   Compile for the given platform. (default: macosx)
                                                - android
                                                - iphoneos
-                                               - iphonesimulator
                                                - linux
                                                - macosx
                                                - mingw
                                                - watchos
-                                               - watchsimulator
                                                - windows
     -a ARCH, --arch=ARCH                   Compile for the given architecture. (default: auto)
                                                - android: armv5te armv6 armv7-a armv8-a arm64-v8a
-                                               - iphoneos: armv7 armv7s arm64
-                                               - iphonesimulator: i386 x86_64
+                                               - iphoneos: armv7 armv7s arm64 i386 x86_64
                                                - linux: i386 x86_64
                                                - macosx: i386 x86_64
                                                - mingw: i386 x86_64
-                                               - watchos: armv7 armv7s arm64
-                                               - watchsimulator: i386 x86_64
+                                               - watchos: armv7 armv7s arm64 i386 x86_64
                                                - windows: x86 x64 amd64 x86_amd64
     -m MODE, --mode=MODE                   Compile for the given mode. (default: release)
                                                - debug
