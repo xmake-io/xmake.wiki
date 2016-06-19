@@ -1,11 +1,11 @@
-* install
+* Install
   * [windows](install)
   * [macosx/linux](install)
-* usage
+* Usages
   * [create empty project](create empty project)
   * [compile project](compile project)
   * [run target](run target)
   * [package targets](package targets)
-* project
-* other
+* Project
+* Others
   * [xmake projects](xmake projects)
