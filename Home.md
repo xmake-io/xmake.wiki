@@ -1,4 +1,4 @@
-##The Automatic Cross-platform Build Tool [![Build Status](https://api.travis-ci.org/waruqi/xmake.svg)](https://travis-ci.org/waruqi/xmake) [![donate](http://tboox.org/static/img/donate.gif)](http://tboox.org/donation/)
+##The Automatic Cross-platform Build Tool [![donate](http://tboox.org/static/img/donate.gif)](http://tboox.org/donation/)
 
 ## introduction
 
