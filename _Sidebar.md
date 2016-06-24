@@ -15,6 +15,6 @@
 * [Website](http://www.tboox.org)
 * [Codes](https://github.com/waruqi/xmake)
 * [Install](install)
-* [Changelogs](https://github.com/waruqi/xmake/blob/master/CHANGELOG.md)
+* [Changelog](https://github.com/waruqi/xmake/blob/master/CHANGELOG.md)
 * [Contacts](contacts)
 * [Donation](donate)
