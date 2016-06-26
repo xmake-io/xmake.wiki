@@ -2,7 +2,7 @@
   * [Windows](install)
   * [Macosx/Linux](install)
 * Usages
-  * [Create empty project](create empty project)
+  * [Create project](create project)
   * [Compile project](compile project)
   * [Run target](run target)
   * [Package targets](package targets)
