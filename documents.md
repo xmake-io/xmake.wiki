@@ -1,11 +1,13 @@
 * Install
-  * [windows](install)
-  * [macosx/linux](install)
+  * [Windows](install)
+  * [Macosx/Linux](install)
 * Usages
-  * [create empty project](create empty project)
-  * [compile project](compile project)
-  * [run target](run target)
-  * [package targets](package targets)
+  * [Create empty project](create empty project)
+  * [Compile project](compile project)
+  * [Run target](run target)
+  * [Package targets](package targets)
 * Project
+  * [A simple xmake.lua](A simple xmake.lua)
+  * [Api lists](工程描述api文档)
 * Others
-  * [xmake projects](xmake projects)
+  * [Xmake projects](xmake projects)
