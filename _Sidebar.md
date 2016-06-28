@@ -7,7 +7,7 @@
 * [更新](https://github.com/waruqi/xmake/blob/master/CHANGELOG.md)
 * [贡献](https://github.com/waruqi/xmake/blob/master/CONTRIBUTING.md)
 * [联系](联系)
-* [捐赠](donate)
+* [捐赠](http://tboox.org/cn/donation/)
 * [公告](公告)
 
 ### English
@@ -19,4 +19,4 @@
 * [Changelog](https://github.com/waruqi/xmake/blob/master/CHANGELOG.md)
 * [Contributing](https://github.com/waruqi/xmake/blob/master/CONTRIBUTING.md)
 * [Contacts](contacts)
-* [Donation](donate)
+* [Donation](http://tboox.org/donation/)
