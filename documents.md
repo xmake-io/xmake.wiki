@@ -9,5 +9,6 @@
 * Project
   * [A simple xmake.lua](A simple xmake.lua)
   * [Api lists](工程描述api文档)
+  * [Merge static library](Merge static library)
 * Others
   * [Xmake projects](xmake projects)
