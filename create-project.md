@@ -37,13 +37,19 @@ Usage: xmake create [options] [target]
 Create a new project.
 
 Options: 
-    -n NAME, --name=NAME                   The project name.
-    -f FILE, --file=FILE                   Create a given xmake.lua file. (default: xmake.lua)
-    -P PROJECT, --project=PROJECT          Create from the given project directory.
+        --backtrace                        Print backtrace information for debugging.
+        --version                          Print the version number and exit.
+    -h, --help                             Print this help message and exit.
+                                           
+    -F FILE, --file=FILE                   Read a given xmake.lua file.
+    -P PROJECT, --project=PROJECT          Change to the given project directory.
                                            Search priority:
                                                1. The Given Command Argument
                                                2. The Envirnoment Variable: XMAKE_PROJECT_DIR
                                                3. The Current Directory
+                                           
+    -v, --verbose                          Print lots of verbose information.
+    -n NAME, --name=NAME                   The project name.
     -l LANGUAGE, --language=LANGUAGE       The project language (default: c)
                                                - c
                                                - c++
@@ -72,10 +78,5 @@ Options:
                                                - language: swift
                                                  1. The Console Program
                                            
-    -v, --verbose                          Print lots of verbose information.
-        --version                          Print the version number and exit.
-    -h, --help                             Print this help message and exit.
-                                           
     target                                 Create the given target.
-                                           Uses the project name as target if not exists.
-```
+                                           Uses the project name as target if not exists.```
