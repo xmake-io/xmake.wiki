@@ -4,4 +4,5 @@ Some xmake projects：
 * [gbox](https://github.com/waruqi/gbox)：A multi-platform 2d graphic library
 * [itrace](https://github.com/waruqi/itrace)：Trace objc method call for ios and mac
 * [libsvx](https://github.com/caikelun/libsvx): A pure C network library
+* [GitMsg](https://github.com/LER0ever/GitMsg): encrypted messaging to replace E-Mail
 * [wTestC](https://github.com/avaicode/wTestC)
