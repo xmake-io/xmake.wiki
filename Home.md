@@ -1,4 +1,4 @@
-##The Automatic Cross-platform Build Tool 
+##A make-like build utility based on Lua 
 
 [![Build Status](https://api.travis-ci.org/waruqi/xmake.svg)](https://travis-ci.org/waruqi/xmake) [![Join the chat at https://gitter.im/waruqi/xmake](https://badges.gitter.im/waruqi/xmake.svg)](https://gitter.im/waruqi/xmake?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge) [![donate](http://tboox.org/static/img/donate.svg)](http://xmake.io/pages/donation.html)
 
@@ -60,8 +60,8 @@ so that any developer can quickly pick it up and enjoy the productivity boost wh
 
 ####In the plans
 
-- Manage package and dependence
-- Download package automaticlly
+- Manage package and dependencies
+- Download package automatically
 - Create package repository for porting other third-party source codes, it's goal is that one people port it and many people shared.
 - Implement more plugins
 - Create more project file for IDE (.e.g vs, xcode ..)
@@ -191,7 +191,7 @@ Some projects using xmake:
 
 - Email:   	    
 	- waruqi@gmail.com
-- website: 	    
+- Website: 	    
 	- [xmake.io](http://www.xmake.io)
 	- [tboox.org](http://www.tboox.org)
 	- [tboox.net](http://www.tboox.net)
@@ -412,13 +412,13 @@ xmake的目标是开发者更加关注于项目本身开发，简化项目的描
 
 #### 联系方式
 
-- email:   	    
+- Email:   	    
 	- waruqi@gmail.com
 	- waruqi@126.com
-- website: 	    
+- Website: 	    
 	- [xmake.io](http://www.xmake.io/cn)
 	- [tboox.org](http://www.tboox.org/cn)
 	- [tboox.net](http://www.tboox.net/cn)
-- qq(group):    
+- QQ(group):    
 	- 343118190
 
