@@ -15,26 +15,25 @@ Plugins:
 * macro: Record and playback some xmake commands repeatly.
 * doxygen：Generate doxygen document automatically.
 * hello:  The demo plugin and only print: 'hello xmake!'
-* project：Generate project file for IDE, only generate makefile now and will generate vs, xcode project in the feature
+* project：Generate project file for IDE, only generate makefile now and will generate vs, xcode project in the future
 
-接下来我们介绍下本文的重点，一个简单的hello xmake插件的开发，代码如下：
+Next we write a simple plugin demo for printing 'hello xmake!'
 
 ```lua
--- 定义一个名叫hello的插件任务
+-- define a plugin task 
 task("hello")
 
-    -- 设置类型为插件
+    -- set the category for showing it in plugin category menu (optional)
     set_category("plugin")
 
-    -- 插件运行的入口
+    -- the main entry of the plugin
     on_run(function ()
 
-        -- 显示hello xmake!
+        -- print 'hello xmake!'
         print("hello xmake!")
-
     end)
 
-    -- 设置插件的命令行选项，这里没有任何参数选项，仅仅显示插件描述
+    -- set the menu options, but we put empty options now.
     set_menu({
                     -- usage
                     usage = "xmake hello [options]"
@@ -47,7 +46,7 @@ task("hello")
                 }) 
 ```
 
-这个插件的文件结构如下：
+The file tree of this plugin:
 
 ```
 hello
@@ -55,39 +54,37 @@ hello
 
 ``` 
 
-现在一个最简单的插件写完了，那怎么让它被xmake检测到呢，有三种方式：
+Now one of the most simple plugin finished, how was it to be xmake detected it, there are three ways:
 
-1. 把 hello 这个文件夹放置在 xmake的插件安装目录 xmake/plugins，这个里面都是些内建的插件
-2. 把 hello 文件夹防止在 ~/.xmake/plugins 用户全局目录，这样对当前xmake 全局生效
-3. 把 hello 文件夹防止在任意地方，通过在工程描述文件xmake.lua中调用`add_plugindirs("./hello")` 添加当前的工程的插件搜索目录，这样只对当前工程生效
+1. Put this plugin directory into xmake/plugins the source codes as the builtin plugin.
+2. Put this plugin directory into ~/.xmake/plugins as the global user plugin.
+3. Put this plugin directory to anywhere and call `add_plugindirs("./hello")` in xmake.lua as the local project plugin.
 
-接下来，我们尝试运行下这个插件：
+Next we run this plugin
 
 ```bash
 xmake hello
 ```
 
-显示结果：
+The results is 
 
 ```
 hello xmake!
 ```
 
-当然你可以通过set_menu中添加一些自定义的参数，这个等后续再详细介绍
-
-最后我们还可以在target自定义的脚本中运行这个插件：
+Finally, we can also run this plugin in the custom scripts of `xmake.lua`
 
 ```lua
 
 target("demo")
     
-    -- 构建之后运行插件
+    -- run this plugin after building target
     after_build(function (target)
   
-        -- 导入task模块
+        -- import task module
         import("core.project.task")
 
-        -- 运行插件任务
+        -- run the plugin task
         task.run("hello")
     end)
 ```
