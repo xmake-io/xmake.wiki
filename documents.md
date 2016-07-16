@@ -10,6 +10,8 @@
   * [A simple xmake.lua](A simple xmake.lua)
   * [Api lists](工程描述api文档)
   * [Merge static library](Merge static library)
+  * [Batch checking library functions](Batch checking library functions)
+* Plugin
   * [Plugin development of hello xmake](Plugin development of hello xmake)
 * Others
   * [Xmake projects](xmake projects)
