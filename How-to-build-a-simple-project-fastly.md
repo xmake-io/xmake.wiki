@@ -169,6 +169,7 @@ Or we build it for iphoneos.
 
 ```bash
 $ xmake f -p iphoneos
+
 checking for the architecture ... armv7
 checking for the Xcode SDK version for iphoneos ... 9.2
 checking for the target minimal version ... 9.2
@@ -217,4 +218,96 @@ $ xmake
 [00%]: ccache compiling.release src/main.c
 [100%]: linking.release hello
 build ok!👌
+```
+
+Last, we attempt to build it for mingw.
+
+```bash
+$ xmake f -p mingw --sdk=/usr/local/i386-mingw32-4.3.0/
+
+checking for the architecture ... i386
+checking for the c compiler (cc) ... i386-mingw32-gcc
+checking for the c++ compiler (cxx) ... i386-mingw32-g++
+checking for the assember (as) ... i386-mingw32-gcc
+checking for the linker (ld) ... i386-mingw32-g++
+checking for the static library archiver (ar) ... i386-mingw32-ar
+checking for the static library extractor (ex) ... i386-mingw32-ar
+checking for the shared library linker (sh) ... i386-mingw32-g++
+checking for the swift compiler (sc) ... no
+configure
+{
+    ex = "/usr/local/i386-mingw32-4.3.0/bin/i386-mingw32-ar"
+,   ccache = "ccache"
+,   ndk = "~/files/android-ndk-r10e/"
+,   sc = "xcrun -sdk iphoneos swiftc"
+,   sdk = "/usr/local/i386-mingw32-4.3.0/"
+,   cc = "/usr/local/i386-mingw32-4.3.0/bin/i386-mingw32-gcc"
+,   ndk_sdkver = 21
+,   buildir = "build"
+,   plat = "mingw"
+,   as = "/usr/local/i386-mingw32-4.3.0/bin/i386-mingw32-gcc"
+,   toolchains = "/Users/ruki/files/android-ndk-r10e/toolchains/arm-linux-androideabi-4.9/prebuilt/darwin-x86_64/bin"
+,   arch = "i386"
+,   mxx = "xcrun -sdk iphoneos clang++"
+,   xcode_dir = "/Applications/Xcode.app"
+,   target_minver = "9.2"
+,   sh = "/usr/local/i386-mingw32-4.3.0/bin/i386-mingw32-g++"
+,   mode = "release"
+,   host = "macosx"
+,   cxx = "/usr/local/i386-mingw32-4.3.0/bin/i386-mingw32-g++"
+,   make = "make"
+,   dd = "xcrun -sdk macosx lldb"
+,   kind = "static"
+,   ar = "/usr/local/i386-mingw32-4.3.0/bin/i386-mingw32-ar"
+,   xcode_sdkver = "9.2"
+,   ld = "/usr/local/i386-mingw32-4.3.0/bin/i386-mingw32-g++"
+,   mm = "xcrun -sdk iphoneos clang"
+}
+configure ok!
+
+$ xmake
+
+[00%]: ccache compiling.release src/main.c
+[100%]: linking.release hello.exe
+build ok!👌
+``` 
+
+xmake can build project directly on cmd if your system is windows and it will check your vs tools automatically.
+
+.e.g
+
+```bash
+$ xmake
+
+checking for the architecture ... x86
+checking for the Microsoft Visual Studio version ... 2008
+checking for the c compiler (cc) ... cl.exe
+checking for the c++ compiler (cxx) ... cl.exe
+checking for the assember (as) ... ml.exe
+checking for the linker (ld) ... link.exe
+checking for the static library archiver (ar) ... link.exe -lib
+checking for the shared library linker (sh) ... link.exe -dll
+checking for the static library extractor (ex) ... lib.exe
+configure
+{
+    ex = "lib.exe"
+,   sh = "link.exe -dll"
+,   host = "windows"
+,   ar = "link.exe -lib"
+,   as = "ml.exe"
+,   plat = "windows"
+,   buildir = "build"
+,   arch = "x86"
+,   cc = "cl.exe"
+,   cxx = "cl.exe"
+,   mode = "release"
+,   clean = true
+,   kind = "static"
+,   ld = "link.exe"
+,   vs = "2008"
+}
+configure ok!
+[00%]: compiling.release src\main.c
+[100%]: linking.release hello.exe
+build ok!
 ```
