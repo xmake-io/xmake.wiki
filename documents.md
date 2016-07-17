@@ -13,7 +13,7 @@
   * [Batch checking library functions](Batch checking library functions)
   * [How to build a simple project quickly](How to build a simple project fastly)
 * Demo
-  * [create and build project](create and build project)
+  * [Create and build project](Create and build project)
 * Plugin
   * [Plugin development of hello xmake](Plugin development of hello xmake)
 * Others
