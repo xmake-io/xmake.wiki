@@ -6,12 +6,13 @@
   * [Compile project](compile project)
   * [Run target](run target)
   * [Package targets](package targets)
+  * [How to build a simple project quickly](How to build a simple project fastly)
+  * [How to configure project](How to configure project)
 * Project
   * [A simple xmake.lua](A simple xmake.lua)
   * [Api lists](工程描述api文档)
   * [Merge static library](Merge static library)
   * [Batch checking library functions](Batch checking library functions)
-  * [How to build a simple project quickly](How to build a simple project fastly)
   * [Builtin variable and native shell](Builtin variable and native shell)
 * Demo
   * [Create and build project](Create and build project)
