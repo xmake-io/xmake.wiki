@@ -1,19 +1,30 @@
-####windows
-1. download xmake source codes
-2. enter the xmake directory
-3. run install.bat 
-4. select the install directory and enter
-5. please wait some mintues
 
-####linux/macosx
-1. git clone git@github.com:waruqi/xmake.git
-2. cd ./xmake
-3. sudo ./install
+## Install on windows
 
-####homebrew for macosx
-1. ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
-2. sudo brew install xmake
+1. Download xmake source codes
+2. Enter the source code directory
+3. Run `install.bat`
+4. Select the installed directory and enter into this directory
+5. Please wait some mintues
 
-####homebrew for linux
-1. ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/linuxbrew/go/install)"
-2. sudo brew install xmake
+## Install from source codes on linux and macosx
+
+```bash
+$ git clone git@github.com:waruqi/xmake.git
+$ cd ./xmake
+$ sudo ./install
+```
+
+## Install using homebrew on macosx
+
+```bash
+$ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+$ sudo brew install xmake
+```
+
+## Install using homebrew on linux
+
+```bash
+$ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/linuxbrew/go/install)"
+$ sudo brew install xmake
+```
