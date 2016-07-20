@@ -7,7 +7,7 @@
   * [Run target](run target)
   * [Package targets](package targets)
   * [How to build a simple project quickly](How to build a simple project fastly)
-  * [How to configure project](How to configure project)
+  * [How to configure for compiling](How to configure for compiling)
 * Project
   * [A simple xmake.lua](A simple xmake.lua)
   * [Api lists](工程描述api文档)
