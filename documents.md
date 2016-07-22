@@ -8,6 +8,7 @@
   * [Package targets](package targets)
   * [How to build a simple project quickly](How to build a simple project fastly)
   * [How to configure for compiling](How to configure for compiling)
+  * [How to complie project using the cross toolchains](How to complie project using the cross toolchains)
 * Project
   * [A simple xmake.lua](A simple xmake.lua)
   * [Api lists](工程描述api文档)
