@@ -8,7 +8,7 @@ if is_arch("x86_64", "i386") then
 end
 
 --如果当前平台是armv7, arm64, armv7s, armv7-a
-if is_plat("armv7", "arm64", "armv7s", "armv7-a") then
+if is_arch("armv7", "arm64", "armv7s", "armv7-a") then
     -- ...
 end
 ```
@@ -17,7 +17,7 @@ end
 
 ```lua
 --如果当前平台是arm平台
-if is_plat("arm*") then
+if is_arch("arm*") then
     -- ...
 end
 ```
