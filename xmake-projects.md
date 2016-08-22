@@ -7,3 +7,4 @@ Some xmake projects：
 * [libsvx](https://github.com/caikelun/libsvx): A pure C network library
 * [GitMsg](https://github.com/LER0ever/GitMsg): encrypted messaging to replace E-Mail
 * [wTestC](https://github.com/avaicode/wTestC)
+* [xmake-cpputest](https://github.com/longbai/xmake-cpputest): Setup test project for embedded C development with CppUTest built using XMake
