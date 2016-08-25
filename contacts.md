@@ -1,4 +1,3 @@
-* email: waruqi@gmail.com
-* website: http://www.tboox.org
-* twitter: https://twitter.com/waruqi
-* QQ group: 343118190
+* Email：[waruqi@gmail.com](mailto:waruqi@gmail.com)
+* Homepage：[TBOOX Open Source Project](http://www.tboox.org/cn)
+* Community：[TBOOX Open Source Community](http://www.tboox.org/forum)
