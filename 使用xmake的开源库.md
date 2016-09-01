@@ -7,5 +7,4 @@
 * [benchbox](https://github.com/waruqi/benchbox): The Benchmark Testing Box
 * [libsvx](https://github.com/caikelun/libsvx)：linux下的高性能服务器通信框架
 * [GitMsg](https://github.com/LER0ever/GitMsg): encrypted messaging to replace E-Mail
-* [wTestC](https://github.com/avaicode/wTestC)
 * [xmake-cpputest](https://github.com/longbai/xmake-cpputest): Setup test project for embedded C development with CppUTest built using XMake
