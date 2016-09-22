@@ -101,17 +101,17 @@ option选项设置api
  * [add_arflags](高级特性之自定义选项)：添加静态库归档选项
  * [add_shflags](高级特性之自定义选项)：添加动态库链接选项
  * [add_vectorexts](高级特性之自定义选项)：添加向量扩展指令
- * [add_defines](高级特性之自定义选项)
- * [add_defines_if_ok](高级特性之自定义选项)
- * [add_defines_h_if_ok](高级特性之自定义选项)
- * [add_undefines](高级特性之自定义选项)
- * [add_undefines_if_ok](高级特性之自定义选项)
- * [add_undefines_h_if_ok](高级特性之自定义选项)
+ * [add_defines](高级特性之自定义选项)：添加宏定义
+ * [add_defines_if_ok](高级特性之自定义选项)：如果检测选项通过，则添加宏定义
+ * [add_defines_h_if_ok](高级特性之自定义选项)：如果检测选项通过，则添加宏定义到配置头文件
+ * [add_undefines](高级特性之自定义选项)：取消宏定义
+ * [add_undefines_if_ok](高级特性之自定义选项)：如果检测选项通过，则取消宏定义
+ * [add_undefines_h_if_ok](高级特性之自定义选项)：如果检测选项通过，则在配置头文件中取消宏定义
 
 task任务api
- * [set_menu](高级特性之自定义task任务)
- * [set_category](高级特性之自定义task任务)
- * [on_run](高级特性之自定义task任务)
+ * [set_menu](高级特性之自定义task任务)：设置任务菜单
+ * [set_category](高级特性之自定义task任务)：设置任务类别
+ * [on_run](高级特性之自定义task任务)：自定义任务脚本
 
 platform平台api
  * set_os
