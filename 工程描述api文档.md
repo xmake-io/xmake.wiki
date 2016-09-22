@@ -72,30 +72,35 @@ target目标设置api
  * [add_vectorexts](add_vectorexts)：添加向量扩展指令
 
 option选项设置api
- * [option](高级特性之自定义选项)
- * [set_enable](高级特性之自定义选项)
- * [set_showmenu](高级特性之自定义选项)
- * [set_category](高级特性之自定义选项)
- * [set_warnings](高级特性之自定义选项)
- * [set_optimize](高级特性之自定义选项)
- * [set_languages](高级特性之自定义选项)
- * [set_description](高级特性之自定义选项)
- * [add_bindings](高级特性之选项绑定)
- * [add_rbindings](高级特性之选项绑定)
- * [add_links](高级特性之自定义选项)
- * [add_linkdirs](高级特性之自定义选项)
- * [add_includedirs](高级特性之自定义选项)
- * [add_cincludes](高级特性之自定义选项)
- * [add_cxxincludes](高级特性之自定义选项)
- * [add_cfuncs](高级特性之自定义选项)
- * [add_cxxfuncs](高级特性之自定义选项)
- * [add_ctypes](高级特性之自定义选项)
- * [add_cxxtypes](高级特性之自定义选项)
- * [add_cflags](高级特性之自定义选项)
- * [add_cxflags](高级特性之自定义选项)
- * [add_cxxflags](高级特性之自定义选项)
- * [add_ldflags](高级特性之自定义选项)
- * [add_vectorexts](高级特性之自定义选项)
+ * [option](高级特性之自定义选项)：定义选项
+ * [set_default](高级特性之自定义选项)：设置默认值
+ * [set_showmenu](高级特性之自定义选项)：设置是否启用菜单显示
+ * [set_category](高级特性之自定义选项)：设置选项分类，仅用于菜单显示
+ * [set_warnings](高级特性之自定义选项)：设置编译警告级别
+ * [set_optimize](高级特性之自定义选项)：设置编译优化选项
+ * [set_languages](高级特性之自定义选项)：设置语言标准
+ * [set_description](高级特性之自定义选项)：设置菜单显示描述
+ * [add_bindings](高级特性之选项绑定)：添加关联选项，同步启用和禁用
+ * [add_rbindings](高级特性之选项绑定)：添加逆向关联选项，同步启用和禁用
+ * [add_links](高级特性之自定义选项)：添加链接库
+ * [add_linkdirs](高级特性之自定义选项)：添加链接搜索目录
+ * [add_includedirs](高级特性之自定义选项)：添加头文件搜索目录
+ * [add_cincludes](高级特性之自定义选项)：添加c头文件检测
+ * [add_cxxincludes](高级特性之自定义选项)：添加c++头文件检测
+ * [add_cfuncs](高级特性之自定义选项)：添加c函数检测
+ * [add_cxxfuncs](高级特性之自定义选项)：添加c++函数检测
+ * [add_ctypes](高级特性之自定义选项)：添加c类型检测
+ * [add_cxxtypes](高级特性之自定义选项)：添加c++类型检测
+ * [add_cflags](高级特性之自定义选项)：添加c编译选项
+ * [add_cxflags](高级特性之自定义选项)：添加c/c++编译选项
+ * [add_cxxflags](高级特性之自定义选项)：添加c++编译选项
+ * [add_mflags](高级特性之自定义选项)：添加objc编译选项
+ * [add_mxflags](高级特性之自定义选项)：添加objc/objc++编译选项
+ * [add_mxxflags](高级特性之自定义选项)：添加objc++编译选项
+ * [add_ldflags](高级特性之自定义选项)：添加链接选项
+ * [add_arflags](高级特性之自定义选项)：添加静态库归档选项
+ * [add_shflags](高级特性之自定义选项)：添加动态库链接选项
+ * [add_vectorexts](高级特性之自定义选项)：添加向量扩展指令
  * [add_defines](高级特性之自定义选项)
  * [add_defines_if_ok](高级特性之自定义选项)
  * [add_defines_h_if_ok](高级特性之自定义选项)
