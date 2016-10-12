@@ -22,7 +22,7 @@
 add_subdirs("src/tbox") 
 
 -- 如果xmake f --demo=true，启用了demo模块，那么包含demo目录
-if options("demo") then add_subdirs("src/demo") end
+if is_option("demo") then add_subdirs("src/demo") end
 ```
 
 默认情况下，xmake会去编译在所有xmake.lua中描述的所有target目标，如果只想编译指定目标，可以执行：
