@@ -8,3 +8,5 @@ Some xmake projects：
 * [libsvx](https://github.com/caikelun/libsvx): A pure C network library
 * [GitMsg](https://github.com/LER0ever/GitMsg): encrypted messaging to replace E-Mail
 * [xmake-cpputest](https://github.com/longbai/xmake-cpputest): Setup test project for embedded C development with CppUTest built using XMake
+* [wTest](https://github.com/avaicode/wTest): wTest is a Weightless OI/ACM Tester,which can take place of cena and lowsars on Linux,and it also supports Windows.
+* [LightInk3D](https://github.com/baisai/LightInk3D): 3d engine develop from urho3d
