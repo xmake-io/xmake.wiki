@@ -15,6 +15,7 @@
   * [Merge static library](Merge static library)
   * [Batch checking library functions](Batch checking library functions)
   * [Builtin variable and native shell](Builtin variable and native shell)
+  * [Two Syntax Styles](Two Syntax Styles)
 * Demo
   * [Create and build project](Create and build project)
 * Plugin
