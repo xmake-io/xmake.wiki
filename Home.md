@@ -76,7 +76,7 @@ If you want to known more, please refer to:
 
 #### Examples
 
-![xmakevideo](http://tboox.org/static/img/xmake/videodemo.gif)
+![videodemo](http://tboox.org/static/img/xmake/videodemo.gif)
 
 Create a c++ console project:
 
