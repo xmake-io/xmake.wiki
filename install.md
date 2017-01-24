@@ -1,11 +1,8 @@
 
 ### Install on windows
 
-1. Download xmake source codes
-2. Enter the source code directory
-3. Run `install.bat`
-4. Select the installed directory and enter into this directory
-5. Please wait some mintues
+1. Download xmake installer ([Releases](https://github.com/tboox/xmake/releases))
+2. Run xmake-[version].exe
 
 ### Install from source codes on linux and macosx
 
