@@ -1,3 +1,9 @@
+### New Documents
+
+The wiki documents will no longer be maintained, please see the new [documents](http://xmake.io/#/home)
+
+### Old Documents
+
 * Install
   * [Windows](install)
   * [Macosx/Linux](install)
