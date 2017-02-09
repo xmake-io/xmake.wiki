@@ -1,3 +1,9 @@
+### 新版接口文档
+
+wiki上的文档已停止维护，后续会逐步迁移到新的 [接口文档地址](http://xmake.io/#/zh/manual)
+
+### 老版接口文档
+
 根域api
  * [set_project](set_project)：设置工程名
  * [set_version](set_version)：设置工程版本
