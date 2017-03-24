@@ -10,3 +10,5 @@ Some xmake projects：
 * [xmake-cpputest](https://github.com/longbai/xmake-cpputest): Setup test project for embedded C development with CppUTest built using XMake
 * [wTest](https://github.com/avaicode/wTest): wTest is a Weightless OI/ACM Tester,which can take place of cena and lowsars on Linux,and it also supports Windows.
 * [LightInk3D](https://github.com/baisai/LightInk3D): 3d engine develop from urho3d
+* [nmscc](https://github.com/lumpyzhu/nmscc): the missing c++ 1z library.
+* [libBG](https://github.com/TitanSnow/libBG): A lightwight high-speed good-designed big interger library for C++ with FFT
