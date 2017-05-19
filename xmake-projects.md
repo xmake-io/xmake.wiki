@@ -13,3 +13,5 @@ Some xmake projects：
 * [nmscc](https://github.com/lumpyzhu/nmscc): the missing c++ 1z library.
 * [libBG](https://github.com/TitanSnow/libBG): A lightwight high-speed good-designed big interger library for C++ with FFT
 * [sciter-todolist](https://github.com/lidroid/sciter-todolist): A WunderList-like TODO list based on sciter
+* [LC-Finder](https://github.com/lc-soft/LC-Finder): A simple pciture resource manager, support tag search and thumbnail preview. 
+* [libsv](https://github.com/uael/sv): Public domain semantic versioning in c.
