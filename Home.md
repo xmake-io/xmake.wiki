@@ -4,6 +4,11 @@
 
 [![logo](http://tboox.org/static/img/xmake/logo256.png)](http://xmake.io)
 
+    __  ___ __  __  __ _| | ______ 
+    \ \/ / |  \/  |/ _  | |/ / __ \
+     >  <  | \__/ | /_| |   <  ___/
+    /_/\_\_|_|  |_|\__ \|_|\_\____| 
+
 ## Introduction ([中文](/README_zh.md))
 
 xmake is a make-like build utility based on lua. 
