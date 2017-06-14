@@ -7,7 +7,8 @@
     \ \/ / |  \/  |/ _  | |/ / __ \
      >  <  | \__/ | /_| |   <  ___/
     /_/\_\_|_|  |_|\__ \|_|\_\____| 
-```
+```[![logo](http://tboox.org/static/img/xmake/logo256.png)](http://xmake.io)
+
 
 ## Introduction ([中文](/README_zh.md))
 
