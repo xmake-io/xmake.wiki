@@ -35,6 +35,14 @@
   </div>
 
   <p>A make-like build utility based on Lua</p>
+  <p>
+                         _
+    __  ___ __  __  __ _| | ______
+    \ \/ / |  \/  |/ _  | |/ / __ \
+     >  <  | \__/ | /_| |   <  ___/
+    /_/\_\_|_|  |_|\__ \|_|\_\____|
+                         by ruki, tboox.org
+   </p>
 </div>
 
 ## Introduction ([中文](/README_zh.md))
