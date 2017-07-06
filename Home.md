@@ -10,7 +10,7 @@
       <img src="https://img.shields.io/travis/tboox/xmake/master.svg?style=flat-square" alt="travis-ci" />
     </a>
     <a href="https://ci.appveyor.com/project/waruqi/xmake/branch/master">
-      <img src="https://ci.appveyor.com/api/projects/status/ry9oa2mxrj8hk613/branch/master?svg=true" alt="Build Status" />
+      <img src="https://img.shields.io/appveyor/ci/waruqi/xmake/master.svg?style=flat-square" alt="appveyor-ci" />
     </a>
     <a href="https://codecov.io/gh/tboox/xmake">
       <img src="https://img.shields.io/codecov/c/github/tboox/xmake/master.svg?style=flat-square" alt="Coverage" />
