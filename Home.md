@@ -29,6 +29,9 @@
     <a href="https://gitter.im/tboox/tboox?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge">
       <img src="https://img.shields.io/gitter/room/tboox/tboox.svg?style=flat-square&colorB=96c312" alt="Gitter" />
     </a>
+    <a href="http://xmake.io/pages/donation.html#donate">
+      <img src="(http://tboox.org/static/img/donate.sv" alt="Donate" />
+    </a>
   </div>
 
   <p>A make-like build utility based on Lua</p>
