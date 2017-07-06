@@ -7,7 +7,7 @@
 
   <div>
     <a href="https://travis-ci.org/tboox/xmake">
-      <img src="https://api.travis-ci.org/tboox/xmake.svg?branch=master" alt="Build Status" />
+      <img src="https://img.shields.io/travis/tboox/xmake/master.svg?style=flat-square" alt="travis-ci" />
     </a>
     <a href="https://ci.appveyor.com/project/waruqi/xmake/branch/master">
       <img src="https://ci.appveyor.com/api/projects/status/ry9oa2mxrj8hk613/branch/master?svg=true" alt="Build Status" />
