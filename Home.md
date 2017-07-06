@@ -13,7 +13,10 @@
       <img src="https://ci.appveyor.com/api/projects/status/ry9oa2mxrj8hk613/branch/master?svg=true" alt="Build Status" />
     </a>
     <a href="https://github.com/tboox/xmake/releases">
-      <img src="https://img.shields.io/github/downloads/tboox/xmake/total.svg?style=flat-square" alt="Github All Releases" />
+      <img src="https://img.shields.io/github/release/tboox/xmake.svg?style=flat-square" alt="Github All Releases" />
+    </a>
+    <a href="https://github.com/tboox/xmake/releases">
+      <img src="https://img.shields.io/github/downloads/tboox/xmake/total.svg?style=flat-square" alt="Downloads" />
     </a>
   </div>
   <div>
