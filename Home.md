@@ -17,7 +17,6 @@
     </a>
   </div>
   <div>
-    
     <a href="https://github.com/tboox/xmake/blob/master/LICENSE.md">
       <img src="https://img.shields.io/github/license/tboox/xmake.svg?colorB=f48041&style=flat-square" alt="license" />
     </a>
