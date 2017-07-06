@@ -1,5 +1,5 @@
 <div align="center">
-  <a href="https://github.com/tboox/xmake">
+  <a href="http://xmake.io">
     <img width="200" heigth="200" src="http://tboox.org/static/img/xmake/logo256c.png">
   </a>  
 
