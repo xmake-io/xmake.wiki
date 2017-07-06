@@ -12,6 +12,9 @@
     <a href="https://ci.appveyor.com/project/waruqi/xmake/branch/master">
       <img src="https://ci.appveyor.com/api/projects/status/ry9oa2mxrj8hk613/branch/master?svg=true" alt="Build Status" />
     </a>
+    <a href="https://codecov.io/gh/tboox/xmake">
+      <img src="https://img.shields.io/codecov/c/github/tboox/xmake/master.svg?style=flat-square" alt="Coverage" />
+    </a>
     <a href="https://github.com/tboox/xmake/releases">
       <img src="https://img.shields.io/github/release/tboox/xmake.svg?style=flat-square" alt="Github All Releases" />
     </a>
