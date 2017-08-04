@@ -15,3 +15,9 @@
 * [sciter-todolist](https://github.com/lidroid/sciter-todolist): A WunderList-like TODO list based on sciter
 * [LC-Finder](https://github.com/lc-soft/LC-Finder): A simple pciture resource manager, support tag search and thumbnail preview. 
 * [libsv](https://github.com/uael/sv): Public domain semantic versioning in c.
+* [eelua](https://github.com/hilarryxu/eelua): A lua script engine for EverEdit
+* [xval](https://github.com/luzhlon/xval): xval是一个轻量级的C++动态类型对象库，主要用于与其他动态语言的通信
+* [srpc](https://github.com/luzhlon/srpc): srpc是一个基于TCP流和msgpack的RPC协议
+* [websocket-cpp](https://github.com/luzhlon/websocket-cpp): websocket-protocol's implementation with multithread synchronization model in C++
+* [slib](https://github.com/myzhang1029/slib): The slib stands for the SBL Portable Programming Interface Library. 
+
