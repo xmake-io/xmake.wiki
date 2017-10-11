@@ -1,3 +1,5 @@
+      <img src="https://raw.githubusercontent.com/tboox/xmake-vscode/master/res/completion.gif" width="80%" />
+
 <div align="center">
   <a href="http://xmake.io">
     <img width="200" heigth="200" src="http://tboox.org/static/img/xmake/logo256c.png">
