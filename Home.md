@@ -1,6 +1,5 @@
-
 <div align="center">
-  <a href="http://xmake.io">
+  <a href="http://xmake.io/cn">
     <img width="200" heigth="200" src="http://tboox.org/static/img/xmake/logo256c.png">
   </a>  
 
@@ -39,49 +38,55 @@
     <a href="https://jq.qq.com/?_wv=1027&k=5hpwWFv">
       <img src="https://img.shields.io/badge/chat-on%20QQ-ff69b4.svg?style=flat-square" alt="QQ" />
     </a>
-    <a href="http://xmake.io/pages/donation.html#donate">
+    <a href="http://xmake.io/cn/pages/donation.html#donate">
       <img src="https://img.shields.io/badge/donate-us-orange.svg?style=flat-square" alt="Donate" />
     </a>
   </div>
 
-  <p>A cross-platform build utility based on Lua</p>
+  <p>一个基于Lua的轻量级跨平台自动构建工具</p>
 </div>
 
-## Introduction ([中文](/README_zh.md))
+## 简介
 
-xmake is a cross-platform build utility based on lua. 
+XMake是一个基于Lua的轻量级跨平台自动构建工具，支持在各种主流平台上构建项目
 
-The project focuses on making development and building easier and provides many features (.e.g package, install, plugin, macro, action, option, task ...), 
-so that any developer can quickly pick it up and enjoy the productivity boost when developing and building project.
+xmake的目标是开发者更加关注于项目本身开发，简化项目的描述和构建，并且提供平台无关性，使得一次编写，随处构建
 
-If you want to known more, please refer to:
+它跟cmake、automake、premake有点类似，但是机制不同，它默认不会去生成IDE相关的工程文件，采用直接编译，并且更加的方便易用
+采用lua的工程描述语法更简洁直观，支持在大部分常用平台上进行构建，以及交叉编译
 
-* [Documents](http://xmake.io/#/home)
-* [HomePage](http://www.xmake.io)
+并且xmake提供了创建、配置、编译、打包、安装、卸载、运行等一些actions，使得开发和构建更加的方便和流程化。
+
+不仅如此，它还提供了许多更加高级的特性，例如插件扩展、脚本宏记录、批量打包、自动文档生成等等。。
+
+如果你想要了解更多，请参考：
+
+* [在线文档](http://xmake.io/#/zh/)
+* [项目主页](http://www.xmake.io/cn)
 * [Github](https://github.com/tboox/xmake)
 * [Gitee](https://gitee.com/tboox/xmake)
 
-## Installation
+## 安装
 
-#### via curl
+#### 使用curl
 
 ```bash
 bash <(curl -fsSL https://raw.githubusercontent.com/tboox/xmake/master/scripts/get.sh)
 ```
 
-#### via wget
+#### 使用wget
 
 ```bash
 bash <(wget https://raw.githubusercontent.com/tboox/xmake/master/scripts/get.sh -O -)
 ```
 
-#### via powershell
+#### 使用powershell
 
 ```bash
 Invoke-Expression (Invoke-Webrequest 'https://raw.githubusercontent.com/tboox/xmake/master/scripts/get.ps1' -UseBasicParsing).Content
 ```
 
-## Simple description
+## 简单的工程描述
 
 ```lua
 target("console")
@@ -89,25 +94,40 @@ target("console")
     add_files("src/*.c") 
 ```
 
-## Build project
+## 构建工程
 
 ```bash
 $ xmake
 ```
 
-## Run target
+## 运行目标
 
 ```bash
 $ xmake run console
 ```
 
-## Debug target
+## 调试程序
 
 ```bash
 $ xmake run -d console
 ```
 
-## Support features
+## 配置平台
+
+```bash
+$ xmake f -p [windows|linux|macosx|android|iphoneos ..] -a [x86|arm64 ..] -m [debug|release]
+$ xmake
+```
+
+## 图形化菜单配置
+
+```bash
+$ xmake f --menu
+```
+
+<img src="http://xmake.io/assets/img/index/menuconf.gif" width="60%" />
+
+## 支持特性
 
 * Tasks
 * Macros
@@ -116,7 +136,7 @@ $ xmake run -d console
 * Plugins
 * Templates
 
-## Support platforms
+## 支持平台
 
 * Windows (x86, x64, amd64, x86_amd64)
 * Macosx (i386, x86_64)
@@ -126,7 +146,7 @@ $ xmake run -d console
 * WatchOS (armv7k, i386)
 * Mingw (i386, x86_64)
 
-## Support Languages
+## 支持语言
 
 * C/C++
 * Objc/Objc++
@@ -136,29 +156,72 @@ $ xmake run -d console
 * Rust
 * Dlang
 
-## Builtin Plugins
+## 内置插件
 
-* Macros script plugin
-* Run the custom lua script plugin
-* Generate IDE project file plugin（makefile, vs2002 - vs2017 .. ）
-* Generate doxygen document plugin
+#### 宏记录脚本和回放插件
 
-## More Plugins
+```bash
+$ xmake m -b                        # 开始记录
+$ xmake f -p iphoneos -m debug
+$ xmake
+$ xmake m -e                        # 结束记录
+$ xmake m .                         # 回放命令
+```
 
-Please download and install from the plugins repository [xmake-plugins](https://github.com/tboox/xmake-plugins).
+#### 加载自定义lua脚本插件
 
-## Examples
+```bash
+$ xmake l ./test.lua
+$ xmake l -c "print('hello xmake!')"
+$ xmake l lib.detect.find_tool gcc
+```
 
-[![asciicast](https://asciinema.org/a/133693.png)](https://asciinema.org/a/133693)
+#### 生成IDE工程文件插件（makefile, vs2002 - vs2017, ...）
 
-Create a c++ console project:
+```bash
+$ xmake project -k vs2017 -m "debug,release"
+```
+
+#### 生成doxygen文档插件
+
+```bash
+$ xmake doxygen [srcdir]
+```
+
+## 更多插件
+
+请到插件仓库进行下载安装: [xmake-plugins](https://github.com/tboox/xmake-plugins).
+
+## IDE和编辑器插件
+
+* [xmake-vscode](https://github.com/tboox/xmake-vscode)
+
+<img src="https://raw.githubusercontent.com/tboox/xmake-vscode/master/res/problem.gif" width="60%" />
+
+* [xmake-sublime](https://github.com/tboox/xmake-sublime)
+
+<img src="https://raw.githubusercontent.com/tboox/xmake-sublime/master/res/problem.gif" width="60%" />
+
+* [xmake-idea](https://github.com/tboox/xmake-idea)
+
+<img src="https://raw.githubusercontent.com/tboox/xmake-idea/master/res/problem.gif" width="60%" />
+
+* [xmake.vim](https://github.com/luzhlon/xmake.vim) (third-party, thanks [@luzhlon](https://github.com/luzhlon))
+
+## 简单例子
+
+<a href="https://asciinema.org/a/133693">
+<img src="https://asciinema.org/a/133693.png" width="60%" />
+</a>
+
+创建一个c++ console项目：
 
 ```bash
     xmake create -l c++ -t 1 console
- or xmake create --language=c++ --template=1 console
+or  xmake create --language=c++ --template=1 console
 ```
 
-Project xmakefile: xmake.lua
+工程描述文件：xmake.lua
 
 ```lua
 target("console")
@@ -166,9 +229,9 @@ target("console")
     add_files("src/*.c") 
 ```
 
-Configure project:
+配置工程：
 
-This is optional, if you compile the targets only for linux, macosx and windows and the default compilation mode is release.
+   这个是可选的步骤，如果只想编译当前主机平台的项目，是可以不用配置的，默认编译release版本。
 
 ```bash
    xmake f -p iphoneos -m debug
@@ -182,29 +245,29 @@ or xmake config -p mingw --sdk=/mingwsdk
 or xmake config --help
 ```
 
-Compile project：
-
+编译工程：
+     
 ```bash
    xmake
 or xmake -r
 or xmake --rebuild
 ```
 
-Run target：
+运行目标：
 
 ```bash
    xmake r console
 or xmake run console
 ```
 
-Debug target：
+调试目标：
 
 ```bash
    xmake r -d console
 or xmake run -d console
 ```
 
-Package all：
+打包所有：
 
 ```bash
    xmake p
@@ -214,7 +277,7 @@ or xmake package -o /tmp
 or xmake package --output=/tmp
 ```
 
-Package all archs using macro:
+通过宏脚本打包所有架构:
    
 ```bash
    xmake m package 
@@ -223,7 +286,7 @@ or xmake m package -p macosx -f "-m debug" -o /tmp/
 or xmake m package --help
 ```
 
-Install targets：
+安装目标：
 
 ```bash
    xmake i
@@ -233,8 +296,8 @@ or xmake install -o /tmp
 or xmake install --output=/tmp
 ```
 
-If you need known more detailed usage，please refer to [documents](https://github.com/waruqi/xmake/wiki/documents)
-or run:
+详细使用方式和参数说明，请参考[文档](https://github.com/waruqi/xmake/wiki/%E7%9B%AE%E5%BD%95)
+或者运行：
 
 ```bash
    xmake -h
@@ -245,7 +308,14 @@ or xmake macro --help
 ...
 ```
 
-The simple xmake.lua file:
+## 一些使用xmake的项目：
+
+* [tbox](https://github.com/waruqi/tbox)
+* [gbox](https://github.com/waruqi/gbox)
+* [libsvx](https://github.com/caikelun/libsvx)
+* [更多项目](https://github.com/waruqi/xmake/wiki/%E4%BD%BF%E7%94%A8xmake%E7%9A%84%E5%BC%80%E6%BA%90%E5%BA%93)
+
+## 简单例子
 
 ```c
 -- the debug mode
@@ -281,37 +351,28 @@ target("test")
     add_files("src/*.c") 
 ```
 
-If you want to know more, please refer to:
+## 联系方式
 
-## Documents
+* 邮箱：[waruqi@gmail.com](mailto:waruqi@gmail.com)
+* 主页：[tboox.org](http://www.tboox.org/cn)
+* 社区：[TBOOX开源社区](https://github.com/tboox/community/issues)
+* QQ群：343118190
+* 微信公众号：tboox-os
 
-* [Documents](https://github.com/waruqi/xmake/wiki/documents)
-* [Codes](https://github.com/waruqi/xmake)
+## 感谢
 
-## Projects
+* [TitanSnow](https://github.com/TitanSnow): 提供xmake [logo](https://github.com/TitanSnow/ts-xmake-logo) 和安装脚本
+* [uael](https://github.com/uael): 提供语义版本跨平台c库 [sv](https://github.com/uael/sv)
 
-Some projects using xmake:
+## 支持项目
 
-* [tbox](https://github.com/waruqi/tbox)
-* [gbox](https://github.com/waruqi/gbox)
-* [libsvx](https://github.com/caikelun/libsvx)
-* [more](https://github.com/waruqi/xmake/wiki/xmake-projects)
-
-## Contacts
-
-* Email：[waruqi@gmail.com](mailto:waruqi@gmail.com)
-* Homepage：[tboox.org](http://www.tboox.org)
-* Community：[tboox@community](https://github.com/tboox/community/issues)
-
-## Backers
-
-Thank you to all our backers! 🙏 [[Become a backer](https://opencollective.com/xmake#backer)]
+xmake项目属于个人开源项目，它的发展需要您的帮助，如果您愿意支持xmake项目的开发，欢迎为其捐赠，支持它的发展。 🙏 [[支持此项目](https://opencollective.com/xmake#backer)]
 
 <a href="https://opencollective.com/xmake#backers" target="_blank"><img src="https://opencollective.com/xmake/backers.svg?width=890"></a>
 
-## Sponsors
+## 赞助项目
 
-Support this project by becoming a sponsor. Your logo will show up here with a link to your website. [[Become a sponsor](https://opencollective.com/xmake#sponsor)]
+通过赞助支持此项目，您的logo和网站链接将显示在这里。[[赞助此项目](https://opencollective.com/xmake#sponsor)]
 
 <a href="https://opencollective.com/xmake/sponsor/0/website" target="_blank"><img src="https://opencollective.com/xmake/sponsor/0/avatar.svg"></a>
 <a href="https://opencollective.com/xmake/sponsor/1/website" target="_blank"><img src="https://opencollective.com/xmake/sponsor/1/avatar.svg"></a>
