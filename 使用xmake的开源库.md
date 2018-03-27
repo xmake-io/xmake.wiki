@@ -21,4 +21,6 @@
 * [websocket-cpp](https://github.com/luzhlon/websocket-cpp): websocket-protocol's implementation with multithread synchronization model in C++
 * [slib](https://github.com/myzhang1029/slib): The slib stands for the SBL Portable Programming Interface Library. 
 * [libacl](https://github.com/acl-dev/acl): 一个高级c/c++网络库 
+* [libfiber](https://github.com/acl-dev/libfiber): The high performance coroutine library for Linux/FreeBSD/Windows, supporting select/poll/epoll/kqueue/iocp/windows GUI
+* [EasyCrossPlatform_src](https://github.com/EasyCrossPlatformLib/EasyCrossPlatform_src): An easy-to-use crossplatform C++ Library, primarily for server-side development.
 
