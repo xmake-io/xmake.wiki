@@ -68,7 +68,6 @@ If you want to known more, please refer to:
     /_/\_\_|_|  |_|\__ \|_|\_\____| 
 
                          by ruki, tboox.org
-
 ```
 
 ## Installation
