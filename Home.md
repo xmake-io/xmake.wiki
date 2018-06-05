@@ -4,7 +4,7 @@
   </a>  
 
   <h1>xmake</h1>
-
+<video src="https://assets.zeit.co/video/upload/q_50/v1523864337/hyper/hyper2.mp4" autoplay="" loop="" playsinline="" class="jsx-537214302"></video>
   <div>
     <a href="https://travis-ci.org/tboox/xmake">
       <img src="https://img.shields.io/travis/tboox/xmake/master.svg?style=flat-square" alt="travis-ci" />
