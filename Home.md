@@ -43,7 +43,7 @@
   <p>A cross-platform build utility based on Lua</p>
 </div>
 
-## Introduction ([中文](/README_zh.md))
+## Introduction ([中文](https://github.com/tboox/xmake/blob/master/README_zh.md))
 
 xmake is a cross-platform build utility based on lua. 
 
