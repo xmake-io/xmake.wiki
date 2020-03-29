@@ -1,18 +1,15 @@
 ### 中文
-* [文档](目录)
-* [主页](https://xmake.io)
-* [代码](https://github.com/xmake-io/xmake)
+* [文档](https://xmake.io/#/zh-cn/getting_started)
+* [主页](https://xmake.io/#/zh-cn/)
 * [安装](https://xmake.io/#/zh-cn/guide/installation)
 * [更新](https://github.com/xmake-io/xmake/blob/master/CHANGELOG.md)
 * [贡献](https://github.com/xmake-io/xmake/blob/master/CONTRIBUTING.md)
 * [联系](https://xmake.io/#/zh-cn/about/contact)
 * [捐赠](https://xmake.io/#/zh-cn/about/sponsor)
-* [公告](公告)
 
 ### English
-* [Documents](documents)
+* [Documents](https://xmake.io/#/getting_started)
 * [Website](https://xmake.io)
-* [Codes](https://github.com/xmake-io/xmake)
 * [Install](https://xmake.io/#/guide/installation)
 * [Changelog](https://github.com/xmake-io/xmake/blob/master/CHANGELOG.md)
 * [Contributing](https://github.com/xmake-io/xmake/blob/master/CONTRIBUTING.md)
