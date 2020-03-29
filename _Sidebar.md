@@ -10,8 +10,8 @@
 ### English
 * [Documents](https://xmake.io/#/getting_started)
 * [Website](https://xmake.io)
-* [Install](https://xmake.io/#/guide/installation)
-* [Changelog](https://github.com/xmake-io/xmake/blob/master/CHANGELOG.md)
-* [Contributing](https://github.com/xmake-io/xmake/blob/master/CONTRIBUTING.md)
+* [Installation](https://xmake.io/#/guide/installation)
+* [CHANGELOG](https://github.com/xmake-io/xmake/blob/master/CHANGELOG.md)
+* [CONTRIBUTING](https://github.com/xmake-io/xmake/blob/master/CONTRIBUTING.md)
 * [Contacts](https://xmake.io/#/about/contact)
 * [Donation](https://xmake.io/#/about/sponsor)
