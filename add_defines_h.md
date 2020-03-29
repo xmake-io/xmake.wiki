@@ -1,1 +1,0 @@
-添加宏定义到config.h配置文件，config.h的设置，可参考 [set_config_h](set_config_h)
