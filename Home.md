@@ -57,14 +57,11 @@ If you want to know more, please refer to: [Documents](https://xmake.io/#/home),
 
 ## Supporting the project
 
-You can support the project by checking out our sponsor page. 
-It takes only one click:
+[xmake](https://xmake.io) is being sponsored by the following tool; please help to support us by taking a look and signing up to a free trial”
 
 <a href="https://tracking.gitads.io/?repo=xmake">
  <img src="https://images.gitads.io/xmake" alt="GitAds"/> 
 </a>
-
-<br><i>This advert was placed by <a href="https://tracking.gitads.io/?campaign=gitads&repo=xmake&redirect=gitads.io">GitAds</a> </i>
 
 ### Sponsor
 
