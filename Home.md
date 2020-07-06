@@ -57,7 +57,7 @@ If you want to know more, please refer to: [Documents](https://xmake.io/#/home),
 
 ## Supporting the project
 
-[xmake](https://xmake.io) is being sponsored by the following tool; please help to support us by taking a look and signing up to a free trial”
+[xmake](https://xmake.io) is being sponsored by the following tool; please help to support us by taking a look and signing up to a free trial. 🙏
 
 <a href="https://tracking.gitads.io/?repo=xmake">
  <img src="https://images.gitads.io/xmake" alt="GitAds"/> 
