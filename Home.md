@@ -72,6 +72,8 @@ It takes only one click:
 
 ### Sponsor
 
+Support this project by becoming a sponsor. Your logo will show up here with a link to your website. 🙏 [[Become a sponsor](https://xmake.io/#/about/sponsor)]
+
 ## Installation
 
 #### via curl
