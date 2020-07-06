@@ -62,7 +62,7 @@ Support this project by becoming a sponsor. Your logo will show up here with a l
 
 ## Introduction ([中文](/README_zh.md))
 
-[xmake](https://xmake.io) is a cross-platform build utility based on lua. 
+xmake is a cross-platform build utility based on lua. 
 
 The project focuses on making development and building easier and provides many features (e.g package, install, plugin, macro, action, option, task ...), 
 so that any developer can quickly pick it up and enjoy a productivity boost when developing and building projects.
