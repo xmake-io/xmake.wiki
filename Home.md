@@ -53,11 +53,7 @@ xmake is a cross-platform build utility based on lua.
 The project focuses on making development and building easier and provides many features (e.g package, install, plugin, macro, action, option, task ...), 
 so that any developer can quickly pick it up and enjoy a productivity boost when developing and building projects.
 
-If you want to know more, please refer to:
-
-* [Documents](https://xmake.io/#/home)
-* [Github](https://github.com/xmake-io/xmake)
-* [Gitee](https://gitee.com/tboox/xmake)
+If you want to know more, please refer to: [Documents](https://xmake.io/#/home), [Github](https://github.com/xmake-io/xmake) and [Gitee](https://gitee.com/tboox/xmake)
 
 ## Supporting the project
 
