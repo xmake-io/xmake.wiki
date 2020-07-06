@@ -55,13 +55,7 @@ so that any developer can quickly pick it up and enjoy a productivity boost when
 
 If you want to know more, please refer to:
 
-
-|     |     |     |     |
-| --- | --- | --- | --- |
-|[Documents](https://xmake.io/#/home)|[HomePage](https://xmake.io)|[Github](https://github.com/xmake-io/xmake)|[Gitee](https://gitee.com/tboox/xmake)|
-
 * [Documents](https://xmake.io/#/home)
-* [HomePage](https://xmake.io)
 * [Github](https://github.com/xmake-io/xmake)
 * [Gitee](https://gitee.com/tboox/xmake)
 
@@ -75,6 +69,8 @@ It takes only one click:
 </a>
 
 <br><i>This advert was placed by <a href="https://tracking.gitads.io/?campaign=gitads&repo=xmake&redirect=gitads.io">GitAds</a> </i>
+
+### Sponsor
 
 ## Installation
 
