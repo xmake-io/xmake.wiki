@@ -105,6 +105,8 @@ An official xmake package repository: [xmake-repo](https://github.com/xmake-io/x
 $ xmake
 ```
 
+![](https://xmake.io/assets/img/index/xmake-basic-render.gif)
+
 ## Run target
 
 ```bash
