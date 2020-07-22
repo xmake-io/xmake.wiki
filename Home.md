@@ -420,12 +420,6 @@ Some projects using xmake:
 * [vm86](https://github.com/tboox/vm86)
 * [more](https://github.com/xmake-io/awesome-xmake)
 
-## Example Video
-
-<a href="https://asciinema.org/a/133693">
-<img src="https://asciinema.org/a/133693.png" width="650px" />
-</a>
-
 ## Contacts
 
 * Email：[waruqi@gmail.com](mailto:waruqi@gmail.com)
