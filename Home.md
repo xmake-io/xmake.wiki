@@ -69,7 +69,8 @@ so that any developer can quickly pick it up and enjoy a productivity boost when
 
 If you want to know more, please refer to: [Documents](https://xmake.io/#/home), [Github](https://github.com/xmake-io/xmake) and [Gitee](https://gitee.com/tboox/xmake)
 
-![](https://xmake.io/assets/img/index/xmake-basic-render.gif)
+<img src="https://xmake.io/assets/img/index/xmake-basic-render.gif" width="600px" />
+
 
 ## Installation
 
