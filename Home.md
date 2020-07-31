@@ -420,6 +420,8 @@ We also provide paid technical support to help users quickly solve related probl
 <img src="https://tboox.org/assets/img/xmake-xscode.png" width="650px" />
 </a>
 
+Or you can also consider sponsoring us to get technical support services, [[Become a sponsor](https://xmake.io/#/about/sponsor)]
+
 ## Project Examples
 
 Some projects using xmake:
