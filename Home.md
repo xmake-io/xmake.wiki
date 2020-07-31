@@ -412,6 +412,14 @@ $ ./gradlew app:assembleDebug
 > Task :app:assembleDebug
 ```
 
+## Technical Support
+
+We also provide paid technical support to help users quickly solve related problems. For details, please click the image link below:
+
+<a href="https://xscode.com/waruqi/xmake">
+<img src="https://tboox.org/assets/img/xmake-xscode.png" width="650px" />
+</a>
+
 ## Project Examples
 
 Some projects using xmake:
@@ -430,14 +438,6 @@ Some projects using xmake:
 * Source Code：[Github](https://github.com/xmake-io/xmake), [Gitee](https://gitee.com/tboox/xmake)
 * QQ Group: 343118190(Technical Support), 662147501
 * Wechat Public: tboox-os
-
-## Technical Support
-
-We also provide paid technical support to help users quickly solve related problems. For details, please click the image link below:
-
-<a href="https://xscode.com/waruqi/xmake">
-<img src="https://tboox.org/assets/img/xmake-xscode.png" width="650px" />
-</a>
 
 ## Thanks
 
