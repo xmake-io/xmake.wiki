@@ -1,7 +1,7 @@
 <div align="center">
   <a href="https://xmake.io">
     <img width="160" heigth="160" src="https://tboox.org/static/img/xmake/logo256c.png">
-  </a>  
+  </a>
 
   <h1>xmake</h1>
 
@@ -18,16 +18,19 @@
     <a href="https://github.com/xmake-io/xmake/releases">
       <img src="https://img.shields.io/github/release/xmake-io/xmake.svg?style=flat-square" alt="Github All Releases" />
     </a>
+    <a href="https://aur.archlinux.org/packages/xmake">
+      <img src="https://img.shields.io/aur/votes/xmake.svg?style=flat-square" alt="AUR votes" />
+    </a>
   </div>
   <div>
     <a href="https://github.com/xmake-io/xmake/blob/master/LICENSE.md">
       <img src="https://img.shields.io/github/license/xmake-io/xmake.svg?colorB=f48041&style=flat-square" alt="license" />
     </a>
-    <a href="https://www.reddit.com/r/tboox/">
+    <a href="https://www.reddit.com/r/xmake/">
       <img src="https://img.shields.io/badge/chat-on%20reddit-ff3f34.svg?style=flat-square" alt="Reddit" />
     </a>
-    <a href="https://gitter.im/tboox/tboox?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge">
-      <img src="https://img.shields.io/gitter/room/tboox/tboox.svg?style=flat-square&colorB=96c312" alt="Gitter" />
+    <a href="https://gitter.im/xmake-io/xmake?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge">
+      <img src="https://img.shields.io/gitter/room/xmake-io/xmake.svg?style=flat-square&colorB=96c312" alt="Gitter" />
     </a>
     <a href="https://t.me/tbooxorg">
       <img src="https://img.shields.io/badge/chat-on%20telegram-blue.svg?style=flat-square" alt="Telegram" />
@@ -35,8 +38,8 @@
     <a href="https://jq.qq.com/?_wv=1027&k=5hpwWFv">
       <img src="https://img.shields.io/badge/chat-on%20QQ-ff69b4.svg?style=flat-square" alt="QQ" />
     </a>
-    <a href="https://aur.archlinux.org/packages/xmake">
-      <img src="https://img.shields.io/aur/votes/xmake.svg?style=flat-square" alt="AUR votes" />
+    <a href="https://discord.gg/XXRp26A4Gr">
+      <img src="https://img.shields.io/badge/chat-on%20discord-7289da.svg?style=flat-square" alt="Discord" />
     </a>
     <a href="https://xmake.io/#/sponsor">
       <img src="https://img.shields.io/badge/donate-us-orange.svg?style=flat-square" alt="Donate" />
@@ -48,29 +51,19 @@
 
 ## Supporting the project
 
-xmake is being sponsored by the following tool; please help to support us by taking a look and signing up to a free trial. 🙏
-
-<a href="https://tracking.gitads.io/?repo=xmake">
- <img src="https://images.gitads.io/xmake" alt="GitAds" width="650px"/> 
-</a>
-
-### Sponsor
-
 Support this project by becoming a sponsor. Your logo will show up here with a link to your website. 🙏 [[Become a sponsor](https://xmake.io/#/about/sponsor)]
 
 <a href="https://opencollective.com/xmake#backers" target="_blank"><img src="https://opencollective.com/xmake/backers.svg?width=890"></a>
 
 ## Introduction ([中文](/README_zh.md))
 
-xmake is a cross-platform build utility based on lua. 
+xmake is a lightweight cross-platform build utility based on Lua. It uses xmake.lua to maintain project builds. Compared with makefile/CMakeLists.txt, the configuration syntax is more concise and intuitive. It is very friendly to novices and can quickly get started in a short time. Let users focus more on actual project development.
 
-The project focuses on making development and building easier and provides many features (e.g package, install, plugin, macro, action, option, task ...), 
-so that any developer can quickly pick it up and enjoy a productivity boost when developing and building projects.
+It can compile the project directly like Make/Ninja, or generate project files like CMake/Meson, and it also has a built-in package management system to help users solve the integrated use of C/C++ dependent libraries.
 
 If you want to know more, please refer to: [Documents](https://xmake.io/#/home), [Github](https://github.com/xmake-io/xmake) and [Gitee](https://gitee.com/tboox/xmake)
 
 ![](https://xmake.io/assets/img/index/xmake-basic-render.gif)
-
 
 ## Installation
 
@@ -167,18 +160,31 @@ The test project: [xmake-core](https://github.com/xmake-io/xmake/tree/master/cor
 
 <img src="https://xmake.io/assets/img/index/package_arch.png" width="650px" />
 
+### Supported package repositories
+
+* Official package repository [xmake-repo](https://github.com/xmake-io/xmake-repo) (tbox >1.6.1)
+* Official package manager [Xrepo](https://github.com/xmake-io/xrepo)
+* [User-built repositories](https://xmake.io/#/package/remote_package?id=using-self-built-private-package-repository)
+* Conan (conan::openssl/1.1.1g)
+* Vcpkg (vcpkg:ffmpeg)
+* Homebrew/Linuxbrew (brew::pcre2/libpcre2-8)
+* Pacman on archlinux/msys2 (pacman::libcurl)
+* Clib (clib::clibs/bytes@0.0.4)
+* Dub (dub::log 0.4.3)
+
 ## Supported platforms
 
 * Windows (x86, x64)
-* macOS (i386, x86_64)
+* macOS (i386, x86_64, arm64)
 * Linux (i386, x86_64, cross-toolchains ..)
 * *BSD (i386, x86_64)
 * Android (x86, x86_64, armeabi, armeabi-v7a, arm64-v8a)
 * iOS (armv7, armv7s, arm64, i386, x86_64)
 * WatchOS (armv7k, i386)
 * MSYS (i386, x86_64)
-* MinGW (i386, x86_64)
+* MinGW (i386, x86_64, arm, arm64)
 * Cygwin (i386, x86_64)
+* Wasm (wasm32)
 * Cross (cross-toolchains ..)
 
 ## Supported toolchains
@@ -192,6 +198,7 @@ clang         A C language family frontend for LLVM
 go            Go Programming Language Compiler
 dlang         D Programming Language Compiler
 gfortran      GNU Fortran Programming Language Compiler
+zig           Zig Programming Language Compiler
 sdcc          Small Device C Compiler
 cuda          CUDA Toolkit
 ndk           Android NDK
@@ -204,6 +211,11 @@ mingw         Minimalist GNU for Windows
 gnu-rm        GNU Arm Embedded Toolchain
 envs          Environment variables toolchain
 fasm          Flat Assembler
+tinyc         Tiny C Compiler
+emcc          A toolchain for compiling to asm.js and WebAssembly
+icc           Intel C/C++ Compiler
+ifort         Intel Fortran Compiler
+musl          The musl-based cross-compilation toolchains
 ```
 
 ## Supported Languages
@@ -218,6 +230,24 @@ fasm          Flat Assembler
 * Dlang
 * Fortran
 * Cuda
+* Zig (Experimental)
+
+## Support Features
+
+* Simple project configuration syntax
+* Direct build support, without relying on any third-party back-end make tools
+* Support cross platform
+* Support cross compilation
+* Multi-task parallel compilation support
+* C++20 Module-TS support
+* Support cross-platform C/C++ dependency packages
+* Support self-built distributed and third-party package repositories
+* Support multi-language mixed compilation
+* Flexible lua scripts, rich extension modules
+* Support for generating vsproj/cmake/makefile/compile_commands files
+* REPL interactive execution support
+* Incremental compilation support, automatic analysis of header dependency files
+* Fast switching toolchains
 
 ## Supported Projects
 
@@ -234,7 +264,7 @@ fasm          Flat Assembler
 
 ## More Examples
 
-Debug and release modes:
+#### Debug and release modes
 
 ```lua
 add_rules("mode.debug", "mode.release")
@@ -247,7 +277,7 @@ target("console")
     end
 ```
 
-Custom scripts:
+#### Custom scripts
 
 ```lua
 target("test")
@@ -259,18 +289,22 @@ target("test")
     end)
 ```
 
+#### Automatic integration of dependent packages
+
 Download and use packages in [xmake-repo](https://github.com/xmake-io/xmake-repo) or third-party repositories:
 
 ```lua
 add_requires("tbox >1.6.1", "libuv master", "vcpkg::ffmpeg", "brew::pcre2/libpcre2-8")
-add_requires("conan::OpenSSL/1.0.2n@conan/stable", {alias = "openssl", optional = true, debug = true}) 
+add_requires("conan::openssl/1.1.1g", {alias = "openssl", optional = true, debug = true})
 target("test")
     set_kind("binary")
     add_files("src/*.c")
     add_packages("tbox", "libuv", "vcpkg::ffmpeg", "brew::pcre2/libpcre2-8", "openssl")
 ```
 
-Qt QuickApp Program:
+In addition, we can also use the [xrepo](https://github.com/xmake-io/xrepo) command to quickly install dependent packages.
+
+#### Qt QuickApp Program
 
 ```lua
 target("test")
@@ -279,22 +313,22 @@ target("test")
     add_files("src/qml.qrc")
 ```
 
-Cuda Program:
+#### Cuda Program
 
 ```lua
 target("test")
     set_kind("binary")
     add_files("src/*.cu")
     add_cugencodes("native")
-    add_cugencodes("compute_30")
+    add_cugencodes("compute_35")
 ```
 
-WDK/UMDF Driver Program:
+#### WDK/UMDF Driver Program
 
 ```lua
 target("echo")
     add_rules("wdk.driver", "wdk.env.umdf")
-    add_files("driver/*.c") 
+    add_files("driver/*.c")
     add_files("driver/*.inx")
     add_includedirs("exe")
 
@@ -305,7 +339,7 @@ target("app")
 
 More wdk driver program examples (umdf/kmdf/wdm), please see [WDK Program Examples](https://xmake.io/#/guide/project_examples?id=wdk-driver-program)
 
-iOS/MacOS Application:
+#### iOS/MacOS Application
 
 ```lua
 target("test")
@@ -314,13 +348,24 @@ target("test")
     add_files("src/Info.plist")
 ```
 
-Framework and Bundle Program (iOS/MacOS):
+#### Framework and Bundle Program (iOS/MacOS)
 
 ```lua
 target("test")
     add_rules("xcode.framework") -- or xcode.bundle
     add_files("src/*.m")
     add_files("src/Info.plist")
+```
+
+#### OpenMP Program
+
+```lua
+add_requires("libomp", {optional = true})
+target("loop")
+    set_kind("binary")
+    add_files("src/*.cpp")
+    add_rules("c++.openmp")
+    add_packages("libomp")
 ```
 
 ## Plugins
@@ -344,10 +389,10 @@ $ xmake l lib.detect.find_tool gcc
 $ xmake l
 > print("hello xmake!")
 > {1, 2, 3}
-< { 
+< {
     1,
     2,
-    3 
+    3
   }
 ```
 
@@ -435,8 +480,8 @@ Some projects using xmake:
 
 * Email：[waruqi@gmail.com](mailto:waruqi@gmail.com)
 * Homepage：[tboox.org](https://tboox.org)
-* Community：[/r/tboox on reddit](https://www.reddit.com/r/tboox/)
-* ChatRoom：[Char on telegram](https://t.me/tbooxorg), [Chat on gitter](https://gitter.im/tboox/tboox?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
+* Community：[/r/xmake on reddit](https://www.reddit.com/r/xmake/)
+* ChatRoom：[Char on telegram](https://t.me/tbooxorg), [Chat on gitter](https://gitter.im/xmake-io/xmake?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 * Source Code：[Github](https://github.com/xmake-io/xmake), [Gitee](https://gitee.com/tboox/xmake)
 * QQ Group: 343118190(Technical Support), 662147501
 * Wechat Public: tboox-os
