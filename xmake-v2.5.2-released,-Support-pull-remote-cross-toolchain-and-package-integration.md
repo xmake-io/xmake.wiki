@@ -1,5 +1,5 @@
 
-[xmake](https://github.com/xmake-io/xmake) is a lightweight cross-platform build tool based on Lua. It uses xmake.lua to maintain project builds. Compared with makefile/CMakeLists.txt, the configuration syntax is more Concise and intuitive, it is very friendly to novices, and you can get started quickly in a short time, allowing users to focus more on actual project development.
+[xmake](https://github.com/xmake-io/xmake) is a lightweight cross-platform build tool based on Lua. It uses xmake.lua to maintain project builds. Compared with makefile/CMakeLists.txt, the configuration syntax is more concise and intuitive, it is very friendly to novices, and you can get started quickly in a short time, allowing users to focus more on actual project development.
 
 In version 2.5.2, we added a heavyweight new feature: `Pull remote cross-compilation toolchain automatically`.
 
@@ -11,7 +11,7 @@ And it is easy to make mistakes in configuring the toolchain and the compilation
 Now, xmake can already support the automatic download of the toolchain required by the project, and then use the corresponding toolchain to directly compile the project.
 The user does not need to care about how to configure the toolchain. In any case, just execute the `xmake` command to complete the compilation.
 
-![](/static/img/xmake/muslcc.gif)
+![](https://tboox.org/static/img/xmake/muslcc.gif)
 
 Even for the integration of C/C++ dependent packages, you can automatically switch to the corresponding toolchain to compile, install, and integrate.
 Everything is fully automated and does not require users to worry about it.
