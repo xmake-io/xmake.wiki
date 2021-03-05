@@ -21,6 +21,42 @@ We only need run the following command:
 $ xmake
 ```
 
+## Run built program
+
+```console
+$ xmake run
+hello zig!
+```
+
+## Build with debug mode and load debugger
+
+We need add `mode.debug` rule in xmake.lua first.
+
+```lua
+add_rules("mode.debug", "mode.release")
+target("test")
+     set_kind("binary")
+     add_files("src/*.zig")
+```
+
+then we switch to debug mode and rebuild it.
+
+```console
+$ xmake f -m debug
+$ xmake
+```
+
+and we run target program and load lldb.
+
+```console
+$ xmake -d
+(lldb) target create "/Users/ruki/projects/personal/xmake/tests/projects/package/toolchai
+n_zig/build/macosx/x86_64/debug/test"
+Current executable set to '/Users/ruki/projects/personal/xmake/tests/projects/package/too
+lchain_zig/build/macosx/x86_64/debug/test' (x86_64).
+(lldb)
+``` 
+
 ## Pull zig toolchain automatically
 
 We can download zig toolchain and use it to build zig project automatically if there is not zig on our machine.
