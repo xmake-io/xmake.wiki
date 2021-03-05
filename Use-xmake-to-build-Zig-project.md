@@ -1,3 +1,4 @@
+It is recommended to use the zig 0.8.0-dev version to test the following examples.
 
 ## Create an empty project
 
@@ -128,3 +129,4 @@ zig build-exe -target x86_64-macos-gnu --strip -femit-bin=build/macosx/x86_64/re
 ## More examples
 
 * [Zig Examples](https://github.com/xmake-io/xmake/tree/master/tests/projects/zig)
+* [Docs](https://xmake.io/#/guide/project_examples?id=zig-program)
