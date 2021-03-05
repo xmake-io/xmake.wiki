@@ -11,7 +11,7 @@ xmake.lua content:
 ```lua
 target("test")
      set_kind("binary")
-     add_files("src/*.zig")
+     add_files("src/main.zig")
 ```
 
 ## Build zig project
@@ -37,7 +37,7 @@ We need add `mode.debug` rule in xmake.lua first.
 add_rules("mode.debug", "mode.release")
 target("test")
      set_kind("binary")
-     add_files("src/*.zig")
+     add_files("src/main.zig")
 ```
 
 then we switch to debug mode and rebuild it.
@@ -67,7 +67,7 @@ add_requires("zig 0.7.x")
 
 target("test")
     set_kind("binary")
-    add_files("src/*.zig")
+    add_files("src/main.zig")
     set_toolchains("@zig")
 ```
 
@@ -93,7 +93,7 @@ please input: y (y/n)
 target("demo")
     set_kind("binary")
     add_files("src/*.c")
-    add_files("src/*.zig")
+    add_files("src/main.zig")
 ```
 
 run
@@ -108,7 +108,7 @@ $ xmake
 add_requires("libcurl", "zlib 1.12.x")
 target("demo")
     set_kind("binary")
-    add_files("src/*.zig")
+    add_files("src/main.zig")
     add_packages("libcurl", "zlib")
 ```
 
