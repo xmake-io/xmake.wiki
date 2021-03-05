@@ -87,6 +87,21 @@ please input: y (y/n)
 [100%]: build ok!
 ```
 
+## Build zig and c projects
+
+```lua
+target("demo")
+    set_kind("binary")
+    add_files("src/*.c")
+    add_files("src/*.zig")
+```
+
+run
+
+```console
+$ xmake
+```
+
 ## Use `zig cc` to build c/c++ projects
 
 We write a c++ project with xmake.lua first.
