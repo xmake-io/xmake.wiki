@@ -102,6 +102,16 @@ run
 $ xmake
 ```
 
+## Use c/c++ 3rd packages in zig projects
+
+```lua
+add_requires("libcurl", "zlib 1.12.x")
+target("demo")
+    set_kind("binary")
+    add_files("src/*.zig")
+    add_packages("libcurl", "zlib")
+```
+
 ## Use `zig cc` to build c/c++ projects
 
 We write a c++ project with xmake.lua first.
