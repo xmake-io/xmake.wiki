@@ -28,12 +28,12 @@ target("test")
     add_packages("zlib")
 ```
 
-#### Add gentoo/portable dependency package
+#### Add gentoo/portage dependency package
 
-We also support the use of Portable to integrate dependency packages, and will automatically find packages already installed on the Gentoo system.
+We also support the use of Portage to integrate dependency packages, and will automatically find packages already installed on the Gentoo system.
 
 ```lua
-add_requires("portable::libhandy", {alias = "libhandy"})
+add_requires("portage::libhandy", {alias = "libhandy"})
 
 target("test")
     set_kind("binary")
