@@ -112,7 +112,7 @@ You can also add in xmake.lua:
 add_repositories("local-repo git@github.com:xmake-mirror/myrepo-artifacts.git")
 ```
 
-### New version of the land package plan
+### New local package solution
 
 #### Default packaging format
 
