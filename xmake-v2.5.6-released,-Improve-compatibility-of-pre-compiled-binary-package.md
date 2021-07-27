@@ -141,5 +141,5 @@ Set the current project to only support the two compilation modes release/releas
 
 ### Bugs fixed
 
-* [#489](https://github.com/xmake-io/xmake-repo/pull/489): Fix run os.execv with too long envirnoment value on windows
+* [#489](https://github.com/xmake-io/xmake-repo/pull/489): Fix run os.execv with too long environment value on windows
 
