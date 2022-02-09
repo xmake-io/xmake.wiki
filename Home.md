@@ -50,12 +50,22 @@
   <i>Modern C/C++ build tools, Simple, Fast, Powerful dependency package integration</i><br/>
 </div>
 
-## Supporting the project
+## Support this project
 
-Support this project by becoming a sponsor. Your logo will show up here with a link to your website. 🙏
+Support this project by [becoming a sponsor](https://xmake.io/#/about/sponsor). Your logo will show up here with a link to your website. 🙏
 
 <a href="https://opencollective.com/xmake#sponsors" target="_blank"><img src="https://opencollective.com/xmake/sponsors.svg?width=890"></a>
 <a href="https://opencollective.com/xmake#backers" target="_blank"><img src="https://opencollective.com/xmake/backers.svg?width=890"></a>
+
+## Technical Support
+
+You can also consider sponsoring us to get extra technical support services via [[Github sponsor program](https://github.com/sponsors/waruqi)],
+then you can get access to [xmake-io/technical-support](https://github.com/xmake-io/technical-support) repository to get more consulting related information.
+
+You will get:
+
+- Handling Issues with higher priority
+- One-to-one technical consulting service
 
 ## Introduction ([中文](/README_zh.md))
 
@@ -230,6 +240,7 @@ sdcc          Small Device C Compiler
 cuda          CUDA Toolkit
 ndk           Android NDK
 rust          Rust Programming Language Compiler
+swift         Swift Programming Language Compiler
 llvm          A collection of modular and reusable compiler and toolchain technologies
 cross         Common cross compilation toolchain
 nasm          NASM Assembler
@@ -552,15 +563,17 @@ $ ./gradlew app:assembleDebug
 > Task :app:assembleDebug
 ```
 
-## Technical Support
+## CI Integration
 
-We also provide paid technical support to help users quickly solve related problems. For details, please click the image link below:
+### GitHub Action
 
-<a href="https://xscode.com/waruqi/xmake">
-<img src="https://tboox.org/assets/img/xmake-xscode.png" width="650px" />
-</a>
+We can use [github-action-setup-xmake](https://github.com/xmake-io/github-action-setup-xmake) to setup Xmake in Github Action.
 
-Or you can also consider sponsoring us to get technical support services, [[Become a sponsor](https://xmake.io/#/about/sponsor)]
+```
+uses: xmake-io/github-action-setup-xmake@v1
+with:
+  xmake-version: latest
+```
 
 ## Who is using Xmake?
 
