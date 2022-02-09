@@ -64,8 +64,8 @@ then you can get access to [xmake-io/technical-support](https://github.com/xmake
 
 You will get:
 
-- Handling Issues with higher priority
-- One-to-one technical consulting service
+- [x] Handling Issues with higher priority
+- [x] One-to-one technical consulting service
 
 ## Introduction ([中文](/README_zh.md))
 
