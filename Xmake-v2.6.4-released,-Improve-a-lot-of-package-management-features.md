@@ -110,7 +110,7 @@ $ xrepo env -l
   - llvm-mingw
   - llvm
   - mingw-w64
-  -devel
+  - devel
   - python3
   - depot_tools
   - python2
