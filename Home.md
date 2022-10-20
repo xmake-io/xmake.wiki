@@ -91,8 +91,6 @@ If you want to know more, please refer to: [Documents](https://xmake.io/#/gettin
 
 ![](https://xmake.io/assets/img/index/xmake-basic-render.gif)
 
-<img src="https://cdn.discordapp.com/attachments/358641222417645568/1032300092515954688/xmake.gif" width="600px" />
-
 ## Installation
 
 #### via curl
@@ -183,6 +181,7 @@ The test project: [xmake-core](https://github.com/xmake-io/xmake/tree/master/cor
 ### Download and build
 
 <img src="https://xmake.io/assets/img/index/package_manage.png" width="650px" />
+<img src="https://cdn.discordapp.com/attachments/358641222417645568/1032300092515954688/xmake.gif" width="600px" />
 
 ### Processing architecture
 
