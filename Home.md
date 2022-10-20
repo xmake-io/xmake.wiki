@@ -91,7 +91,7 @@ If you want to know more, please refer to: [Documents](https://xmake.io/#/gettin
 
 ![](https://xmake.io/assets/img/index/xmake-basic-render.gif)
 
-![](https://cdn.discordapp.com/attachments/358641222417645568/1032300092515954688/xmake.gif)
+<img src="https://cdn.discordapp.com/attachments/358641222417645568/1032300092515954688/xmake.gif" width="600px" />
 
 ## Installation
 
