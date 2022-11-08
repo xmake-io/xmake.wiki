@@ -391,14 +391,14 @@ add_cxxflags("clang::-stdlib=libc++")
 add_cxxflags("gcc::-stdlib=libc++")
 ```
 
-Or.
+Or
 
 ```lua
 add_cxxflags("-stdlib=libc++", {tools = "clang"})
 add_cxxflags("-stdlib=libc++", {tools = "gcc"})
 ```
 
-! > Not just compile flags, but also for link flags such as add_ldflags, which also work.
+Note: Not just compile flags, but also for link flags such as add_ldflags, which also work.
 
 ### renderdoc debugger support
 
@@ -413,7 +413,7 @@ $ xmake run -d
 
 The concrete usage effect is as follows.
 
-<img src="/static/img/xmake/renderdoc.gif" width="650px" />
+<img src="https://tboox.org/static/img/xmake/renderdoc.gif" width="650px" />
 
 ### New C++ exception interface configuration
 
