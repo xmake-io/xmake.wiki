@@ -7,19 +7,16 @@
 
   <div>
     <a href="https://github.com/xmake-io/xmake/actions?query=workflow%3AWindows">
-      <img src="https://img.shields.io/github/workflow/status/xmake-io/xmake/Windows/master.svg?style=flat-square&logo=windows" alt="github-ci" />
+      <img src="https://img.shields.io/github/actions/workflow/status/xmake-io/xmake/windows.yml?branch=master&style=flat-square&logo=windows" alt="github-ci" />
     </a>
     <a href="https://github.com/xmake-io/xmake/actions?query=workflow%3ALinux">
-      <img src="https://img.shields.io/github/workflow/status/xmake-io/xmake/Linux/master.svg?style=flat-square&logo=linux" alt="github-ci" />
+      <img src="https://img.shields.io/github/actions/workflow/status/xmake-io/xmake/linux.yml?branch=master&style=flat-square&logo=linux" alt="github-ci" />
     </a>
     <a href="https://github.com/xmake-io/xmake/actions?query=workflow%3AmacOS">
-      <img src="https://img.shields.io/github/workflow/status/xmake-io/xmake/macOS/master.svg?style=flat-square&logo=apple" alt="github-ci" />
+      <img src="https://img.shields.io/github/actions/workflow/status/xmake-io/xmake/macos.yml?branch=master&style=flat-square&logo=apple" alt="github-ci" />
     </a>
     <a href="https://github.com/xmake-io/xmake/releases">
       <img src="https://img.shields.io/github/release/xmake-io/xmake.svg?style=flat-square" alt="Github All Releases" />
-    </a>
-    <a href="https://aur.archlinux.org/packages/xmake">
-      <img src="https://img.shields.io/aur/votes/xmake.svg?style=flat-square" alt="AUR votes" />
     </a>
   </div>
   <div>
@@ -83,12 +80,12 @@ Xmake = Build backend + Project Generator + Package Manager + [Remote|Distribute
 Although not very precise, we can still understand Xmake in the following way:
 
 ```
-Xmake ~= Make/Ninja + CMake/Meson + Vcpkg/Conan + distcc + ccache/sccache
+Xmake ≈ Make/Ninja + CMake/Meson + Vcpkg/Conan + distcc + ccache/sccache
 ```
 
 If you want to know more, please refer to: [Documents](https://xmake.io/#/getting_started), [Github](https://github.com/xmake-io/xmake) and [Gitee](https://gitee.com/tboox/xmake). You are also welcome to join our [community](https://xmake.io/#/about/contact).
 
-![](https://xmake.io/assets/img/index/xmake-basic-render.gif)
+![](https://github.com/xmake-io/xmake-docs/raw/master/assets/img/index/xmake-basic-render.gif)
 
 ## Installation
 
@@ -123,6 +120,8 @@ If you don't want to use the script to install xmake, see [Installation Guide](h
 <img src="https://xmake.io/assets/img/index/add_require.png" width="600px" />
 
 An official xmake package repository exists at: [xmake-repo](https://github.com/xmake-io/xmake-repo)
+
+<img src="https://github.com/xmake-io/xmake-docs/raw/master/assets/img/index/package.gif" width="650px" />
 
 ## Create project
 
@@ -188,10 +187,6 @@ The test project: [xmake-core](https://github.com/xmake-io/xmake/tree/master/cor
 
 ## Package management
 
-### Download and build
-
-<img src="https://xmake.io/assets/img/index/package.gif" width="650px" />
-
 ### Processing architecture
 
 <img src="https://xmake.io/assets/img/index/package_arch.png" width="650px" />
@@ -215,7 +210,7 @@ The test project: [xmake-core](https://github.com/xmake-io/xmake/tree/master/cor
 
 ### Package management features
 
-* The official repository provides nearly 500+ packages with one-click compilation on all platforms
+* The official repository provides nearly 700+ packages with one-click compilation on all platforms
 * Full platform package support, support for cross-compiled dependent packages
 * Support package virtual environment using `xrepo env shell`
 * Precompiled package acceleration for Windows
@@ -280,6 +275,7 @@ armclang      ARM Compiler Version 6 of Keil MDK
 c51           Keil development tools for the 8051 Microcontroller Architecture
 icx           Intel LLVM C/C++ Compiler
 dpcpp         Intel LLVM C++ Compiler for data parallel programming model based on Khronos SYCL
+masm32        The MASM32 SDK
 ```
 
 ## Supported Languages
