@@ -208,7 +208,7 @@ This is a prototype implementation based on the draft design for module distribu
 
 #### Creating a C++ Modules package for distribution
 
-We start by maintaining a build of the modules using xmake.lua and telling xmake which module files to install for external distribution by specifying ``{install = true}`''.
+We start by maintaining a build of the modules using xmake.lua and telling xmake which module files to install for external distribution by specifying `{install = true}`.
 
 ```lua
 add_rules("mode.release", "mode.debug")
