@@ -141,7 +141,7 @@ target("test")
 
 For a detailed description of this rule, see the documentation: [utils.glsl2spv](https://xmake.io/#/manual/custom_rule?id=utilsglsl2spv), both are used in a similar way and principle.
 
-### Add lib.lua.package module.
+### Add lib.lua.package module
 
 Xmake restricts access to native lua modules and interfaces by default, and this module is mainly used to open up some of the APIs provided by lua to be used on demand.
 
