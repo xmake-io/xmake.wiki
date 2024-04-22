@@ -22,7 +22,7 @@ Xmake ≈ Make/Ninja + CMake/Meson + Vcpkg/Conan + distcc + ccache/sccache
 
 ## Introduction of new features
 
-In the new version, we have added native tool chain support for Hongmeng system and implemented a new native Lua module import support. In addition, we have also made a lot of optimizations to the build speed, and the effect is very obvious.
+In the new version, we have added a new native Lua module import support. In addition, we have also made a lot of optimizations to the build speed, and the effect is very obvious.
 
 ### Add native module support
 
