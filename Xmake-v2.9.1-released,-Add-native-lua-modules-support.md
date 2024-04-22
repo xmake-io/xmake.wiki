@@ -24,20 +24,6 @@ Xmake ≈ Make/Ninja + CMake/Meson + Vcpkg/Conan + distcc + ccache/sccache
 
 In the new version, we have added native tool chain support for Hongmeng system and implemented a new native Lua module import support. In addition, we have also made a lot of optimizations to the build speed, and the effect is very obvious.
 
-### Add HarmonyOS SDK toolchain support
-
-We have added native toolchain compilation support for the Hongmeng OS platform:
-
-```bash
-$ xmake f -p harmony
-```
-
-xmake will also automatically detect the default SDK path. Of course, we can also specify the Harmony SDK path.
-
-```bash
-$ xmake f -p Harmony --sdk=/Users/ruki/Library/Huawei/Sdk/...
-```
-
 ### Add native module support
 
 We know that in xmake, you can import some lua modules through the import interface for use in the script domain. However, if the operation of some modules is time-consuming, then lua implementation is not an ideal choice.
@@ -287,6 +273,20 @@ target("test")
 In the new version, we have also fixed an issue related to parallel builds. After restructuring the scheduler, the build speed has been significantly improved. Especially in incremental compilation scenarios where cpp file compilation takes very slow time, the effect is more obvious.
 
 For relevant background, see: [#4928](https://github.com/xmake-io/xmake/issues/4928).
+
+### Add HarmonyOS SDK toolchain support
+
+We have added native toolchain compilation support for the Hongmeng OS platform:
+
+```bash
+$ xmake f -p harmony
+```
+
+xmake will also automatically detect the default SDK path. Of course, we can also specify the Harmony SDK path.
+
+```bash
+$ xmake f -p Harmony --sdk=/Users/ruki/Library/Huawei/Sdk/...
+```
 
 ## Changelog
 
