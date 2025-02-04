@@ -5,7 +5,7 @@ Below is a curated list of project ideas for Google Summer of Code 2025. These p
 
 ### Xmake Language Server
 
-   Develop a language server for Xmake to provide advanced IDE features like code completion, diagnostics, and documentation hints, improving the developer experience.
+   Develop a language server for Xmake(xmake.lua configuration) to provide advanced IDE features like code completion, diagnostics, and documentation hints, improving the developer experience.
 
 ### Support .NET project on Windows
 
