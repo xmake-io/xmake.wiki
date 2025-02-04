@@ -21,6 +21,10 @@ xmake project -k xcode
 
 see [#4810](https://github.com/xmake-io/xmake/issues/4810)
 
+### Improve xmake-idea plugin to support source code debugging
+
+Plugin source code: https://github.com/xmake-io/xmake-idea
+
 ## How to Contribute
 
 If you're interested in any of these ideas or have your own proposal, feel free to reach out to us on [GitHub Discussions](https://github.com/xmake-io/xmake/discussions) or join our [Community chat](https://discord.gg/xmake).
