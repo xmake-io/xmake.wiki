@@ -9,7 +9,7 @@ Below is a curated list of project ideas for Google Summer of Code 2025. These p
 
 ### Support .NET project on Windows
 
-https://github.com/xmake-io/xmake/issues/6057
+see [#6057](https://github.com/xmake-io/xmake/issues/6057)
 
 ### Native XCode project generator plugin
 
@@ -19,7 +19,7 @@ Generate xcode project file.
 xmake project -k xcode
 ```
 
-https://github.com/xmake-io/xmake/issues/4810
+see [#4810](https://github.com/xmake-io/xmake/issues/4810)
 
 ## How to Contribute
 
