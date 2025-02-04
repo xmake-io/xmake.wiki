@@ -1,4 +1,3 @@
-# Xmake Ideas List for GSoC 2025
 
 Below is a curated list of project ideas for Google Summer of Code 2025. These projects aim to enhance Xmake's capabilities and address key challenges in C/C++ development. Prospective contributors are encouraged to explore these ideas and propose their solutions.
 
