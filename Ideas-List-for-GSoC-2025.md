@@ -3,15 +3,15 @@ Below is a curated list of project ideas for Google Summer of Code 2025. These p
 
 ## Project Ideas
 
-#### Xmake Language Server
+#### 1. Xmake Language Server
 
 Develop a language server for Xmake(xmake.lua configuration) to provide advanced IDE features like code completion, diagnostics, and documentation hints, improving the developer experience.
 
-#### Support .NET project on Windows
+#### 2. Support .NET project on Windows
 
 see [#6057](https://github.com/xmake-io/xmake/issues/6057)
 
-#### Native XCode project generator plugin
+#### 3. Native XCode project generator plugin
 
 Generate xcode project file.
 
@@ -21,7 +21,7 @@ xmake project -k xcode
 
 see [#4810](https://github.com/xmake-io/xmake/issues/4810)
 
-#### Improve xmake-idea plugin to support source code debugging
+#### 4. Improve xmake-idea plugin to support source code debugging
 
 Plugin source code: https://github.com/xmake-io/xmake-idea
 
