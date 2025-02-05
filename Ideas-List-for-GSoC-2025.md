@@ -19,11 +19,19 @@ Generate xcode project file.
 xmake project -k xcode
 ```
 
+The current version of xmake does not support XCode project generation directly, it generates XCode project files by translating xmake scripts to CMake scripts. We want a native XCode project generator that generates XCode project files directly from xmake.lua project scripts. 
+
 see [#4810](https://github.com/xmake-io/xmake/issues/4810)
 
 #### 4. Improve xmake-idea plugin to support source code debugging
 
 Plugin source code: https://github.com/xmake-io/xmake-idea
+
+#### 5. Improve `xmake pack` to support for AppImage
+
+```console
+xmake pack -f appimage
+```
 
 ## How to Contribute
 
