@@ -38,6 +38,10 @@ xmake pack -f appimage
 - [#5675](https://github.com/xmake-io/xmake/issues/5675)
 - https://www.codeproject.com/Articles/4837/Introduction-to-RPC-Part-1
 
+#### 7. Improve xmake documents
+
+Migrate https://github.com/xmake-io/xmake-docs documentation to https://github.com/xmake-io/xmake-gendoc
+
 ## How to Contribute
 
 If you're interested in any of these ideas or have your own proposal, feel free to reach out to us on [GitHub Discussions](https://github.com/xmake-io/xmake/discussions) or join our [Community chat](https://discord.gg/xmake).
